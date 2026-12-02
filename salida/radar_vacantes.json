@@ -1,11 +1,11 @@
 {
  "app": "progresso-radar-vigia",
- "generado": "2026-11-30 19:07",
+ "generado": "2026-12-02 04:05",
  "dias_como_nueva": 7,
  "orgs": {
   "60-decibels": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -14,7 +14,7 @@
   },
   "accion": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -29,7 +29,7 @@
   },
   "80000-hours": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -38,7 +38,7 @@
   },
   "acled": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -47,7 +47,7 @@
   },
   "acceso": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 4,
    "pagina_cambio": false,
@@ -77,7 +77,7 @@
   },
   "350": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -86,7 +86,7 @@
   },
   "accion-contra-el-hambre": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -95,16 +95,16 @@
   },
   "acdi-voca": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": false,
+   "pagina_cambio": true,
    "nuevas": [],
    "lista": []
   },
   "3is": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -113,7 +113,7 @@
   },
   "african-wildlife-foundation": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -122,7 +122,7 @@
   },
   "actionaid": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -131,7 +131,7 @@
   },
   "acumen": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -140,22 +140,65 @@
   },
   "aeiotu": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 1,
+   "activas": 4,
    "pagina_cambio": true,
-   "nuevas": [],
+   "nuevas": [
+    {
+     "t": "Casera jardín infantil Barrido Contador - Bogotá",
+     "u": "https://red.aeiotu.org/talento/oferta/casera-jardin-infantil-barrido-contador-bogota",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": [
+      "Bogotá"
+     ]
+    },
+    {
+     "t": "Maestra Técnica Jardín infantil Barrio Contador - Bogotá",
+     "u": "https://red.aeiotu.org/talento/oferta/maestra-tecnica-jardin-infantil-barrio-contador-bogota",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": [
+      "Bogotá"
+     ]
+    },
+    {
+     "t": "Maestra Licenciada jardín infantil Barrido Contador - Bogotá",
+     "u": "https://red.aeiotu.org/talento/oferta/maestra-licenciada-jardin-infantil-barrido-contador-bogota",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": [
+      "Bogotá"
+     ]
+    }
+   ],
    "lista": [
     {
      "t": "Profesional Mentor TREN Cartagena",
      "u": "https://red.aeiotu.org/talento/oferta/profesional-mentor-tren-cartagena",
+     "l": "Colombia"
+    },
+    {
+     "t": "Casera jardín infantil Barrido Contador - Bogotá",
+     "u": "https://red.aeiotu.org/talento/oferta/casera-jardin-infantil-barrido-contador-bogota",
+     "l": "Colombia"
+    },
+    {
+     "t": "Maestra Técnica Jardín infantil Barrio Contador - Bogotá",
+     "u": "https://red.aeiotu.org/talento/oferta/maestra-tecnica-jardin-infantil-barrio-contador-bogota",
+     "l": "Colombia"
+    },
+    {
+     "t": "Maestra Licenciada jardín infantil Barrido Contador - Bogotá",
+     "u": "https://red.aeiotu.org/talento/oferta/maestra-licenciada-jardin-infantil-barrido-contador-bogota",
      "l": "Colombia"
     }
    ]
   },
   "agata-data-agencia-analitica-de-datos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 6,
    "pagina_cambio": false,
@@ -195,7 +238,7 @@
   },
   "aida-americas": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -204,10 +247,10 @@
   },
   "alianza-educativa": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 3,
-   "pagina_cambio": false,
+   "pagina_cambio": true,
    "nuevas": [],
    "lista": [
     {
@@ -229,7 +272,7 @@
   },
   "act-alliance": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -238,7 +281,7 @@
   },
   "aldeas-infantiles": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -247,7 +290,7 @@
   },
   "alinea": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -256,7 +299,7 @@
   },
   "alianza-por-la-solidaridad-action-aid-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -265,7 +308,7 @@
   },
   "alianza-francesa": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -274,7 +317,7 @@
   },
   "acting-for-life": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -283,7 +326,7 @@
   },
   "amazon-conservation": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.amazonconservation.org/about/careers-internships/",
    "activas": 0,
    "pagina_cambio": false,
@@ -292,7 +335,7 @@
   },
   "alliance-bioversity-ciat": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://alliancebioversityciat.org/es/carreras",
    "activas": 0,
    "pagina_cambio": false,
@@ -301,7 +344,7 @@
   },
   "americares": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.americares.org/take-action/jobs/#1",
    "activas": 0,
    "pagina_cambio": false,
@@ -310,7 +353,7 @@
   },
   "amigos-de-la-tierra-internacional": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -319,7 +362,7 @@
   },
   "agencia-italiana-de-cooperacion-para-el-desarrollo-aics": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 428 Client Error: Precondition Required for url: https://trasparenzabogota.aics.gov.it/index.php?id_sezione=806&id_cat=0",
    "activas": 14,
    "pagina_cambio": false,
@@ -399,10 +442,10 @@
   },
   "agencia-de-cooperacion-internacional-de-medellin": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": [
     {
@@ -419,7 +462,7 @@
   },
   "amazon-watch": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -428,7 +471,7 @@
   },
   "aspen-institute": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.aspeninstitute.org/careers/career-opportunities/",
    "activas": 0,
    "pagina_cambio": false,
@@ -437,7 +480,7 @@
   },
   "ayuda-en-accion": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -446,7 +489,7 @@
   },
   "alliance-for-responsible-mining-arm": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -454,9 +497,9 @@
    "lista": []
   },
   "banco-de-la-republica": {
-   "estado": "ok",
-   "revision": "2026-11-30 19:07",
-   "nota": "",
+   "estado": "error",
+   "revision": "2026-12-02 04:05",
+   "nota": "HTTPError: 504 Server Error: Gateway Time-out for url: https://www.magneto365.com/co/empresas/banrep/empleos",
    "activas": 2,
    "pagina_cambio": true,
    "nuevas": [],
@@ -475,7 +518,7 @@
   },
   "banco-interamericano-de-desarrollo-bid": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -484,7 +527,7 @@
   },
   "aspen-network-of-development-entrepreneurs": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.aspeninstitute.org/programs/aspen-network-development-entrepreneurs/",
    "activas": 0,
    "pagina_cambio": false,
@@ -493,7 +536,7 @@
   },
   "banyan-global": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -502,7 +545,7 @@
   },
   "becas-y-convocatorias": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "activas": 0,
    "pagina_cambio": false,
@@ -511,7 +554,7 @@
   },
   "bridge-for-billions": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -520,7 +563,7 @@
   },
   "british-council": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -529,7 +572,7 @@
   },
   "building-bridges": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Sin página de vacantes en el radar",
    "activas": 0,
    "pagina_cambio": false,
@@ -538,7 +581,7 @@
   },
   "business-and-human-rights-centre": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.business-humanrights.org/en/jobs/",
    "activas": 1,
    "pagina_cambio": false,
@@ -553,7 +596,7 @@
   },
   "birdlife-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -562,7 +605,7 @@
   },
   "cadena": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Sin página de vacantes en el radar",
    "activas": 0,
    "pagina_cambio": false,
@@ -571,7 +614,7 @@
   },
   "ayuda-en-accion-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": false,
@@ -586,7 +629,7 @@
   },
   "c40-cities": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.c40.org/work-with-c40/",
    "activas": 0,
    "pagina_cambio": false,
@@ -595,7 +638,7 @@
   },
   "campana-colombiana-contra-las-minas": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -604,7 +647,7 @@
   },
   "biblored": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -613,7 +656,7 @@
   },
   "care": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -622,7 +665,7 @@
   },
   "care-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -645,7 +688,7 @@
   },
   "calp-network": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -654,7 +697,7 @@
   },
   "careers4change": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -663,7 +706,7 @@
   },
   "caritas-colombiana": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": false,
@@ -683,7 +726,7 @@
   },
   "center-for-international-private-enterprise-cipe": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -692,7 +735,7 @@
   },
   "careers-job-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 9,
    "pagina_cambio": false,
@@ -747,7 +790,7 @@
   },
   "center-for-reproductive-rights": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -756,7 +799,7 @@
   },
   "center-for-justice-and-international-law-cejil": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -764,24 +807,18 @@
    "lista": []
   },
   "american-red-cross": {
-   "estado": "error",
-   "revision": "2026-11-30 19:07",
-   "nota": "HTTPError: 429 Client Error: Too Many Requests for url: https://americanredcross.wd1.myworkdayjobs.com/en-US/American_Red_Cross_Careers",
-   "activas": 1,
+   "estado": "ok",
+   "revision": "2026-12-02 04:05",
+   "nota": "",
+   "activas": 0,
    "pagina_cambio": false,
    "nuevas": [],
-   "lista": [
-    {
-     "t": "Hemovigilance Program Manager/Remote Opportunity",
-     "u": "https://americanredcross.wd1.myworkdayjobs.com/American_Red_Cross_Careers/job/Douglasville-GA/Hemovigilance-Program-Manager-Remote-Opportunity_RC92343",
-     "l": "Douglasville, GA"
-    }
-   ]
+   "lista": []
   },
   "avina": {
-   "estado": "ok",
-   "revision": "2026-11-30 19:07",
-   "nota": "",
+   "estado": "error",
+   "revision": "2026-12-02 04:05",
+   "nota": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.avina.net/consultorias/",
    "activas": 3,
    "pagina_cambio": true,
    "nuevas": [
@@ -815,7 +852,7 @@
   },
   "change-org": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -824,7 +861,7 @@
   },
   "centro-de-estudios-de-justicia-de-las-americas-ceja": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -833,7 +870,7 @@
   },
   "cepal": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.cepal.org/es/oportunidades-empleo",
    "activas": 0,
    "pagina_cambio": false,
@@ -842,53 +879,75 @@
   },
   "chemonics": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": false,
+   "pagina_cambio": true,
    "nuevas": [],
    "lista": []
   },
   "charityjob": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 2,
+   "activas": 4,
    "pagina_cambio": true,
    "nuevas": [
     {
-     "t": "New Business and Partnerships Manager",
-     "u": "https://www.charityjob.co.uk/jobs/nurtureuk/new-business-and-partnerships-manager/1092475",
+     "t": "HR Officer",
+     "u": "https://www.charityjob.co.uk/jobs/cats-protection/hr-officer/1092335",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": []
     },
     {
-     "t": "Skills Development Coordinator",
-     "u": "https://www.charityjob.co.uk/jobs/keep-britain-tidy/skills-development-coordinator/1092501",
+     "t": "Philanthropy Manager",
+     "u": "https://www.charityjob.co.uk/jobs/open-briefing-ltd/philanthropy-manager/1092597",
      "l": "Remoto",
-     "f": "2026-11-30",
-     "c": [
-      "coordinator"
-     ]
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Interim Head of HR",
+     "u": "https://www.charityjob.co.uk/jobs/prospectus-/interim-head-of-hr/1092639",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Financial Consultant",
+     "u": "https://www.charityjob.co.uk/jobs/public-sector/financial-consultant/1092637",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
     }
    ],
    "lista": [
     {
-     "t": "New Business and Partnerships Manager",
-     "u": "https://www.charityjob.co.uk/jobs/nurtureuk/new-business-and-partnerships-manager/1092475",
+     "t": "HR Officer",
+     "u": "https://www.charityjob.co.uk/jobs/cats-protection/hr-officer/1092335",
      "l": "Remoto"
     },
     {
-     "t": "Skills Development Coordinator",
-     "u": "https://www.charityjob.co.uk/jobs/keep-britain-tidy/skills-development-coordinator/1092501",
+     "t": "Philanthropy Manager",
+     "u": "https://www.charityjob.co.uk/jobs/open-briefing-ltd/philanthropy-manager/1092597",
+     "l": "Remoto"
+    },
+    {
+     "t": "Interim Head of HR",
+     "u": "https://www.charityjob.co.uk/jobs/prospectus-/interim-head-of-hr/1092639",
+     "l": "Remoto"
+    },
+    {
+     "t": "Financial Consultant",
+     "u": "https://www.charityjob.co.uk/jobs/public-sector/financial-consultant/1092637",
      "l": "Remoto"
     }
    ]
   },
   "child-rights-international-network-crin": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -897,7 +956,7 @@
   },
   "cesvi": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -906,7 +965,7 @@
   },
   "ciudad-del-saber": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -915,7 +974,7 @@
   },
   "children-change": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -924,16 +983,16 @@
   },
   "cidemos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 3,
    "pagina_cambio": true,
    "nuevas": [
     {
      "t": "Convocatoria exprés Servicios profesionales 004 - 2026",
-     "u": "https://www.cidemos.org/publicaciones/publicaciones/vigentes/convocatoria-expres-servicios-profesionales-004-2026",
+     "u": "https://www.cidemos.org/publicaciones/publicaciones/anteriores/convocatoria-expres-servicios-profesionales-004-2026",
      "l": "Colombia (organización colombiana)",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": []
     },
     {
@@ -951,20 +1010,20 @@
      "l": "Colombia (organización colombiana)"
     },
     {
-     "t": "Convocatoria exprés Servicios profesionales 004 - 2026",
-     "u": "https://www.cidemos.org/publicaciones/publicaciones/vigentes/convocatoria-expres-servicios-profesionales-004-2026",
+     "t": "Convocatoria Banco de Hojas de Vida 003 - 2026",
+     "u": "https://www.cidemos.org/publicaciones/publicaciones/anteriores/convocatoria-banco-de-hojas-de-vida-003-2026",
      "l": "Colombia (organización colombiana)"
     },
     {
-     "t": "Convocatoria Banco de Hojas de Vida 003 - 2026",
-     "u": "https://www.cidemos.org/publicaciones/publicaciones/anteriores/convocatoria-banco-de-hojas-de-vida-003-2026",
+     "t": "Convocatoria exprés Servicios profesionales 004 - 2026",
+     "u": "https://www.cidemos.org/publicaciones/publicaciones/anteriores/convocatoria-expres-servicios-profesionales-004-2026",
      "l": "Colombia (organización colombiana)"
     }
    ]
   },
   "clima-e-sociedade": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Sin página de vacantes en el radar",
    "activas": 0,
    "pagina_cambio": false,
@@ -973,7 +1032,7 @@
   },
   "civil-rights-defenders": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -982,7 +1041,7 @@
   },
   "cicr-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -991,7 +1050,7 @@
   },
   "climatebase": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://climatebase.org/jobs",
    "activas": 1,
    "pagina_cambio": false,
@@ -1006,7 +1065,7 @@
   },
   "climate-group": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1015,7 +1074,7 @@
   },
   "climate-and-development-knowledge-network": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1024,7 +1083,7 @@
   },
   "committed-to-good": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1033,7 +1092,7 @@
   },
   "comision-humanitaria-de-derechos-humanos": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.oas.org/es/CIDH/jsForm/?File=/es/cidh/empleos/empleos.asp",
    "activas": 0,
    "pagina_cambio": false,
@@ -1042,7 +1101,7 @@
   },
   "club-de-fundraising": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1051,7 +1110,7 @@
   },
   "consejo-noruego-de-refugiados": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1060,7 +1119,7 @@
   },
   "conciliation-resources": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1069,7 +1128,7 @@
   },
   "conservation-careers": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1078,7 +1137,7 @@
   },
   "conservacion-internacional-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": false,
@@ -1093,7 +1152,7 @@
   },
   "conservation-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1102,7 +1161,7 @@
   },
   "clac-comercio-justo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1111,7 +1170,7 @@
   },
   "cooperacion-convocatorias-y-demas": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -1120,7 +1179,7 @@
   },
   "consejo-privado-de-competitividad": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Sin página de vacantes en el radar",
    "activas": 0,
    "pagina_cambio": false,
@@ -1129,16 +1188,16 @@
   },
   "convergence": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "control-risks": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": false,
@@ -1153,7 +1212,7 @@
   },
   "corporacion-pan": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1162,19 +1221,11 @@
   },
   "corporacion-interactuar": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": true,
-   "nuevas": [
-    {
-     "t": "Asesor Comercial / Empresarial",
-     "u": "https://corporacion-interactuar.pandape.computrabajo.com/Detail/14256116",
-     "l": "Colombia",
-     "f": "2026-11-23",
-     "c": []
-    }
-   ],
+   "nuevas": [],
    "lista": [
     {
      "t": "Docente Consultor Urabá",
@@ -1190,7 +1241,7 @@
   },
   "corprogreso": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1199,16 +1250,16 @@
   },
   "coopi": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": false,
+   "pagina_cambio": true,
    "nuevas": [],
    "lista": []
   },
   "counterpart-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1217,19 +1268,11 @@
   },
   "creative-associates-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 5,
    "pagina_cambio": true,
-   "nuevas": [
-    {
-     "t": "Country Assessment Consultant",
-     "u": "https://www.creativeassociatesinternational.com/careers/openings/country-assessment-consultant",
-     "l": "Colombia",
-     "f": "2026-11-23",
-     "c": []
-    }
-   ],
+   "nuevas": [],
    "lista": [
     {
      "t": "Call for Experts: Commercial Diplomacy, Trade Promotion & Business Enabling Environment",
@@ -1260,7 +1303,7 @@
   },
   "critertec": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 8,
    "pagina_cambio": false,
@@ -1310,7 +1353,7 @@
   },
   "cuso": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1319,7 +1362,7 @@
   },
   "corus-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -1334,7 +1377,7 @@
   },
   "dai": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1343,7 +1386,7 @@
   },
   "dalberg": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -1352,7 +1395,7 @@
   },
   "courier-newsroom": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Lector bamboohr falló (JSONDecodeError); se usó el detector genérico.",
    "activas": 0,
    "pagina_cambio": false,
@@ -1361,7 +1404,7 @@
   },
   "danish-refugee-council": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1370,7 +1413,7 @@
   },
   "coopermundo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1379,7 +1422,7 @@
   },
   "danish-institute-for-human-rights": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1388,7 +1431,7 @@
   },
   "delivery-associates": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -1403,7 +1446,7 @@
   },
   "caf-banco-de-desarrollo": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "SSLError: HTTPSConnectionPool(host='www.caf.com', port=443): Max retries exceeded with url: /es/trabaja-con-nosotros/empleo/ (Caused by SSLError(SSLCertVerificationError(",
    "activas": 0,
    "pagina_cambio": false,
@@ -1412,7 +1455,7 @@
   },
   "defensoria-del-pueblo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1421,19 +1464,11 @@
   },
   "democracy-jobs": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": true,
-   "nuevas": [
-    {
-     "t": "Development Manager",
-     "u": "https://www.democracyjobs.org/jobs/816985169-development-manager",
-     "l": "Remoto",
-     "f": "2026-11-23",
-     "c": []
-    }
-   ],
+   "nuevas": [],
    "lista": [
     {
      "t": "Better Ballot Iowa Campaign Coordinator (Organizer)",
@@ -1449,7 +1484,7 @@
   },
   "developmentaid": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1458,7 +1493,7 @@
   },
   "devex": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1467,7 +1502,7 @@
   },
   "devtech": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1476,7 +1511,7 @@
   },
   "diakonia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1485,7 +1520,7 @@
   },
   "care-ecuador": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1494,7 +1529,7 @@
   },
   "dejusticia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": false,
@@ -1509,7 +1544,7 @@
   },
   "de-mis-manos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1518,7 +1553,7 @@
   },
   "diagram-consultores": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1527,7 +1562,7 @@
   },
   "dt-global": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1536,7 +1571,7 @@
   },
   "echoing-green": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1545,7 +1580,7 @@
   },
   "ecopetrol": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1554,7 +1589,7 @@
   },
   "education-for-employment": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1563,16 +1598,16 @@
   },
   "educo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "embajada-de-canada-en-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1581,7 +1616,7 @@
   },
   "embajada-britanica-en-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1590,7 +1625,7 @@
   },
   "drugs-for-neglected-diseases-initiative-dndi": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1599,7 +1634,7 @@
   },
   "embajada-de-irlanda-en-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1608,7 +1643,7 @@
   },
   "embajada-de-noruega-en-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1617,7 +1652,7 @@
   },
   "embajada-de-dinamarca-en-colombia": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 520 Server Error: <none> for url: https://colombia.um.dk/es/sobre-nosotros/jobs",
    "activas": 0,
    "pagina_cambio": false,
@@ -1626,7 +1661,7 @@
   },
   "embajada-del-reino-de-los-paises-bajos-en-colombia": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -1635,7 +1670,7 @@
   },
   "embajada-de-suecia-en-colombia": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.swedenabroad.se/es/embajada/colombia-bogot%C3%A1/sobre-nosotros/trabaja-con-nosotros/",
    "activas": 0,
    "pagina_cambio": false,
@@ -1644,7 +1679,7 @@
   },
   "embajada-suiza-en-colombia": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.eda.admin.ch/countries/colombia/es/home/noticias/puestos-vacantes.html",
    "activas": 0,
    "pagina_cambio": false,
@@ -1653,7 +1688,7 @@
   },
   "ethos-atlas": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Sin página de vacantes en el radar",
    "activas": 0,
    "pagina_cambio": false,
@@ -1662,19 +1697,11 @@
   },
   "embajada-de-australia-en-bogota": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
-   "pagina_cambio": true,
-   "nuevas": [
-    {
-     "t": "Position Description",
-     "u": "https://dfatcareers.nga.net.au/publicfiles/dfatcareers/jobs/3CA2F832-EAFF-460A-B29F-B50D0033B72D/Position%20Description%20-%20Bogota%20-%20Consular%20Passports%20and%20Reception%20Officer%20PN%20BC020%20-%20LE3_1.pdf",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-24",
-     "c": []
-    }
-   ],
+   "pagina_cambio": false,
+   "nuevas": [],
    "lista": [
     {
      "t": "Position Description",
@@ -1685,7 +1712,7 @@
   },
   "euro-brussels": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1694,7 +1721,7 @@
   },
   "everyday-peace-indicators": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1703,7 +1730,7 @@
   },
   "european-partnership-for-democracy-epd": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1712,7 +1739,7 @@
   },
   "expertise-france": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1721,7 +1748,7 @@
   },
   "embajada-de-francia-en-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1730,7 +1757,7 @@
   },
   "fao": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1739,7 +1766,7 @@
   },
   "desjardins": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": false,
@@ -1759,10 +1786,10 @@
   },
   "federacion-nacional-de-cacaoteros-fedecacao": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 7,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": [
     {
@@ -1804,7 +1831,7 @@
   },
   "equilibrium": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1813,7 +1840,7 @@
   },
   "extinction-rebellion": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -1822,7 +1849,7 @@
   },
   "finance-in-motion": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -1831,7 +1858,7 @@
   },
   "fao-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -1840,7 +1867,7 @@
   },
   "fondo-accion": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 32,
    "pagina_cambio": false,
@@ -2010,7 +2037,7 @@
   },
   "flip": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -2019,7 +2046,7 @@
   },
   "fudoc": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2028,7 +2055,7 @@
   },
   "fondo-noruego-para-los-derechos-humanos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2037,7 +2064,7 @@
   },
   "dialogo-intereclesial-por-la-paz-de-colombia-dipaz": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 404 Client Error: Not Found for url: https://www.dipazcolombia.org/prensa/",
    "activas": 0,
    "pagina_cambio": false,
@@ -2046,7 +2073,7 @@
   },
   "fundacion-acerias-paz-del-rio": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2055,7 +2082,7 @@
   },
   "fundacion-acesco": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "activas": 0,
    "pagina_cambio": false,
@@ -2064,7 +2091,7 @@
   },
   "fundacion-agricola-himalaya": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2073,7 +2100,7 @@
   },
   "fundacion-alejandro-angel-escobar": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2082,7 +2109,7 @@
   },
   "fundacion-alpina": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2091,7 +2118,7 @@
   },
   "fundacion-alqueria-cavelier": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2100,7 +2127,7 @@
   },
   "fundacion-alvaralice": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2109,11 +2136,46 @@
   },
   "fundacion-amanecer": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 2,
+   "activas": 7,
    "pagina_cambio": true,
    "nuevas": [
+    {
+     "t": "Asesor Comercial Rural Tunja",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-rural-tunja-en-tunja-8B3B836957ADF5CC61373E686DCF3405",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Asesor Comercial Trinidad / San Luis",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-trinidad-san-luis-en-paz-de-ariporo-45A253447C95519461373E686DCF3405",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Asesor Comercial Villanueva",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-villanueva-en-villanueva-5AB2B442EE43290F61373E686DCF3405",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Asesor Comercial Puerto Concordia/ Puerto Rico",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-puerto-concordia-puerto-rico-en-san-jose-del-guaviare-DB15D89A8170B15961373E686DCF3405",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Asesor Comercial Puerto Gaitan",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-puerto-gaitan-en-puerto-gaitan-71F2C9C40925A3DC61373E686DCF3405",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": []
+    },
     {
      "t": "Asesor Comercial Granada",
      "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-granada-en-granada-212F94C3F886D64761373E686DCF3405",
@@ -2132,12 +2194,37 @@
      "t": "Asesor Comercial Granada",
      "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-granada-en-granada-212F94C3F886D64761373E686DCF3405",
      "l": "Colombia (organización colombiana)"
+    },
+    {
+     "t": "Asesor Comercial Rural Tunja",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-rural-tunja-en-tunja-8B3B836957ADF5CC61373E686DCF3405",
+     "l": "Colombia"
+    },
+    {
+     "t": "Asesor Comercial Trinidad / San Luis",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-trinidad-san-luis-en-paz-de-ariporo-45A253447C95519461373E686DCF3405",
+     "l": "Colombia"
+    },
+    {
+     "t": "Asesor Comercial Villanueva",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-villanueva-en-villanueva-5AB2B442EE43290F61373E686DCF3405",
+     "l": "Colombia"
+    },
+    {
+     "t": "Asesor Comercial Puerto Concordia/ Puerto Rico",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-puerto-concordia-puerto-rico-en-san-jose-del-guaviare-DB15D89A8170B15961373E686DCF3405",
+     "l": "Colombia"
+    },
+    {
+     "t": "Asesor Comercial Puerto Gaitan",
+     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-comercial-puerto-gaitan-en-puerto-gaitan-71F2C9C40925A3DC61373E686DCF3405",
+     "l": "Colombia"
     }
    ]
   },
   "fundacion-aprender-a-quererte": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2146,7 +2233,7 @@
   },
   "fundacion-arturo-calle": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -2155,7 +2242,7 @@
   },
   "fundacion-arturo-sesana": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2164,7 +2251,7 @@
   },
   "fundacion-aurelio-llano": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2173,7 +2260,7 @@
   },
   "fundacion-bajo-el-palmar": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 500 Server Error: Internal Server Error for url: https://palcesar.com/trabaje-con-nosotros/",
    "activas": 0,
    "pagina_cambio": false,
@@ -2182,7 +2269,7 @@
   },
   "fundacion-bancolombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2191,7 +2278,7 @@
   },
   "forumciv": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2200,7 +2287,7 @@
   },
   "fundacion-bavaria": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 404 Client Error: Not Found for url: https://www.bavaria.co/talento",
    "activas": 0,
    "pagina_cambio": false,
@@ -2209,7 +2296,7 @@
   },
   "fundacion-belcorp": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 502 Server Error: Bad Gateway for url: https://trabajaenbelcorp.biz/",
    "activas": 0,
    "pagina_cambio": false,
@@ -2218,7 +2305,7 @@
   },
   "fundacion-berta-martinez": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2226,9 +2313,9 @@
    "lista": []
   },
   "fundacion-bolivar-davivienda": {
-   "estado": "ok",
-   "revision": "2026-11-30 19:07",
-   "nota": "",
+   "estado": "error",
+   "revision": "2026-12-02 04:05",
+   "nota": "HTTPError: 504 Server Error: Gateway Time-out for url: https://www.magneto365.com/co/empresas/grupo-bolivar",
    "activas": 0,
    "pagina_cambio": false,
    "nuevas": [],
@@ -2236,7 +2323,7 @@
   },
   "fundacion-caicedo-gonzalez-riopaila-castilla": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2245,7 +2332,7 @@
   },
   "fundacion-carlos-vallecilla-borrero": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2254,7 +2341,7 @@
   },
   "fundacion-carvajal": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2263,7 +2350,7 @@
   },
   "fundacion-acdi-voca": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2272,7 +2359,7 @@
   },
   "fundacion-colombina": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2280,9 +2367,9 @@
    "lista": []
   },
   "fundacion-coomeva": {
-   "estado": "ok",
-   "revision": "2026-11-30 19:07",
-   "nota": "",
+   "estado": "error",
+   "revision": "2026-12-02 04:05",
+   "nota": "HTTPError: 504 Server Error: Gateway Time-out for url: https://www.magneto365.com/co/empresas/coomeva",
    "activas": 0,
    "pagina_cambio": true,
    "nuevas": [],
@@ -2290,7 +2377,7 @@
   },
   "fundacion-corazon-de-cana": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -2299,7 +2386,7 @@
   },
   "fundacion-corficolombiana": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2308,16 +2395,16 @@
   },
   "fundacion-corona": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": false,
+   "pagina_cambio": true,
    "nuevas": [],
    "lista": []
   },
   "fundacion-fanalca": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2326,7 +2413,7 @@
   },
   "fundacion-fomenta": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2335,7 +2422,7 @@
   },
   "fundacion-fraternidad-medellin": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2344,7 +2431,7 @@
   },
   "fundacion-frisby": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2353,7 +2440,7 @@
   },
   "fundacion-gascaribe": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -2362,7 +2449,7 @@
   },
   "fundacion-greenland": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2371,7 +2458,7 @@
   },
   "fundacion-grupo-argos": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://jobs.grupoargos.com/",
    "activas": 0,
    "pagina_cambio": false,
@@ -2379,9 +2466,9 @@
    "lista": []
   },
   "fundacion-grupo-bios": {
-   "estado": "ok",
-   "revision": "2026-11-30 19:07",
-   "nota": "",
+   "estado": "error",
+   "revision": "2026-12-02 04:05",
+   "nota": "HTTPError: 504 Server Error: Gateway Time-out for url: https://www.magneto365.com/co/empresas/grupo-bios",
    "activas": 0,
    "pagina_cambio": false,
    "nuevas": [],
@@ -2389,7 +2476,7 @@
   },
   "fundacion-grupo-epm": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2397,9 +2484,9 @@
    "lista": []
   },
   "fundacion-grupo-social": {
-   "estado": "error",
-   "revision": "2026-11-30 19:07",
-   "nota": "ReadTimeout: HTTPSConnectionPool(host='www.fundaciongruposocial.co', port=443): Read timed out. (read timeout=25)",
+   "estado": "ok",
+   "revision": "2026-12-02 04:05",
+   "nota": "",
    "activas": 0,
    "pagina_cambio": true,
    "nuevas": [],
@@ -2407,7 +2494,7 @@
   },
   "fundacion-haceb": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2416,10 +2503,10 @@
   },
   "fundacion-barco": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": [
     {
@@ -2430,9 +2517,9 @@
    ]
   },
   "fundacion-juan-del-corral": {
-   "estado": "ok",
-   "revision": "2026-11-30 19:07",
-   "nota": "",
+   "estado": "error",
+   "revision": "2026-12-02 04:05",
+   "nota": "HTTPError: 504 Server Error: Gateway Time-out for url: https://www.magneto365.com/co/empresas/cadena",
    "activas": 0,
    "pagina_cambio": false,
    "nuevas": [],
@@ -2440,7 +2527,7 @@
   },
   "fundacion-keralty": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2449,7 +2536,7 @@
   },
   "fundacion-la-cayena": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2458,7 +2545,7 @@
   },
   "fundacion-levapan": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2467,16 +2554,16 @@
   },
   "fundacion-llevando-esperanza": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "fundacion-luker": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2485,7 +2572,7 @@
   },
   "fundacion-mayaguez": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2493,9 +2580,9 @@
    "lista": []
   },
   "fhi-360": {
-   "estado": "error",
-   "revision": "2026-11-30 19:07",
-   "nota": "HTTPError: 429 Client Error: Too Many Requests for url: https://fhi.wd1.myworkdayjobs.com/es/FHI_360_External_Career_Portal",
+   "estado": "ok",
+   "revision": "2026-12-02 04:05",
+   "nota": "Lector workday falló (HTTPError); se usó el detector genérico. La página no es HTML (application/json)",
    "activas": 0,
    "pagina_cambio": false,
    "nuevas": [],
@@ -2503,10 +2590,10 @@
   },
   "fundacion-mineros": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 7,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": [
     {
@@ -2548,7 +2635,7 @@
   },
   "fundacion-monomeros": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.monomeros.com.co/trabaja-con-nosotros/",
    "activas": 0,
    "pagina_cambio": false,
@@ -2557,7 +2644,7 @@
   },
   "fundacion-mundo-mujer": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -2566,16 +2653,16 @@
   },
   "fundacion-cedavida": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "fundacion-ideas-para-la-paz": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 32,
    "pagina_cambio": false,
@@ -2745,7 +2832,7 @@
   },
   "fund-for-global-huan-rights": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2754,7 +2841,7 @@
   },
   "fundacion-otero-lievano": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2763,7 +2850,7 @@
   },
   "fundacion-natura-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 5,
    "pagina_cambio": true,
@@ -2798,7 +2885,7 @@
   },
   "fundacion-pepsico-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2807,7 +2894,7 @@
   },
   "fundacion-pintuco": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2816,19 +2903,11 @@
   },
   "fundacion-plan": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 5,
    "pagina_cambio": true,
-   "nuevas": [
-    {
-     "t": "Analista de Área Personas y Cultura",
-     "u": "https://co.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-area-personas-y-cultura-persona-con-discapacidad-en-bogota-dc-37398DD2AF03F34F61373E686DCF3405",
-     "l": "Remoto",
-     "f": "2026-11-23",
-     "c": []
-    }
-   ],
+   "nuevas": [],
    "lista": [
     {
      "t": "Profesional Líder en Gestión de Licitaciones y Contratación Pública",
@@ -2859,7 +2938,7 @@
   },
   "fundacion-postobon": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "SSLError: HTTPSConnectionPool(host='www.postobon.com', port=443): Max retries exceeded with url: /la-compania/trabaja-nosotros (Caused by SSLError(SSLCertVerificationErro",
    "activas": 0,
    "pagina_cambio": false,
@@ -2868,7 +2947,7 @@
   },
   "fundacion-promigas": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2877,7 +2956,7 @@
   },
   "fundacion-propal": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2886,7 +2965,7 @@
   },
   "fundacion-puerto-aguadulce": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2895,7 +2974,7 @@
   },
   "fundacion-quironsalud-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -2904,7 +2983,7 @@
   },
   "fundacion-ramirez-moreno": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2913,7 +2992,7 @@
   },
   "fundacion-saldarriaga-concha": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -2922,7 +3001,7 @@
   },
   "fundacion-santa-isabel": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 12,
    "pagina_cambio": false,
@@ -2992,7 +3071,7 @@
   },
   "fundacion-santodomingo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3001,7 +3080,7 @@
   },
   "fundacion-scarpetta-gnecco": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -3009,9 +3088,9 @@
    "lista": []
   },
   "fundacion-secretos-para-contar": {
-   "estado": "error",
-   "revision": "2026-11-30 19:07",
-   "nota": "ReadTimeout: HTTPSConnectionPool(host='secretosparacontar.org', port=443): Read timed out. (read timeout=25)",
+   "estado": "ok",
+   "revision": "2026-12-02 04:05",
+   "nota": "",
    "activas": 0,
    "pagina_cambio": true,
    "nuevas": [],
@@ -3019,7 +3098,7 @@
   },
   "fundacion-serena-del-mar": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -3028,7 +3107,7 @@
   },
   "fundacion-sidoc": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3036,9 +3115,9 @@
    "lista": []
   },
   "fundacion-smurfit-westrock": {
-   "estado": "ok",
-   "revision": "2026-11-30 19:07",
-   "nota": "",
+   "estado": "error",
+   "revision": "2026-12-02 04:05",
+   "nota": "HTTPError: 504 Server Error: Gateway Time-out for url: https://www.magneto365.com/co/empresas/smurfit-westrock",
    "activas": 0,
    "pagina_cambio": true,
    "nuevas": [],
@@ -3046,16 +3125,16 @@
   },
   "fundacion-mi-sangre": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "fundacion-sofia-perez-de-soto": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": false,
@@ -3070,7 +3149,7 @@
   },
   "fundacion-sura": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3079,7 +3158,7 @@
   },
   "fundacion-telefonica-movistar": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -3088,7 +3167,7 @@
   },
   "fundacion-terpel": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3097,7 +3176,7 @@
   },
   "fundacion-texmodas": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 502 Server Error: Bad Gateway for url: https://tradealliancecorporation.com/vacantes/",
    "activas": 0,
    "pagina_cambio": false,
@@ -3106,7 +3185,7 @@
   },
   "fundacion-tras-la-perla": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 3,
    "pagina_cambio": true,
@@ -3139,22 +3218,16 @@
   },
   "fundacion-uniban": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 1,
+   "activas": 0,
    "pagina_cambio": true,
    "nuevas": [],
-   "lista": [
-    {
-     "t": "Instituto Técnico",
-     "u": "https://www.fundauniban.org.co/instituto-tecnico-uniban",
-     "l": "Colombia (organización colombiana)"
-    }
-   ]
+   "lista": []
   },
   "fundacion-upb": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 10,
    "pagina_cambio": true,
@@ -3278,68 +3351,11 @@
   },
   "fundacion-wwb-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 8,
    "pagina_cambio": true,
-   "nuevas": [
-    {
-     "t": "Asesor/a comercial",
-     "u": "https://co.computrabajo.com/trabajo-de-asesor-a-comercial",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "Asesor/a comercial freelance",
-     "u": "https://co.computrabajo.com/trabajo-de-asesor-a-comercial-freelance",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "Auxiliar de almacén",
-     "u": "https://co.computrabajo.com/trabajo-de-auxiliar-de-almacen",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "Auxiliar de cocina",
-     "u": "https://co.computrabajo.com/trabajo-de-auxiliar-de-cocina",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "Ejecutivo/a comercial",
-     "u": "https://co.computrabajo.com/trabajo-de-ejecutivo-a-comercial",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "Auxiliar logística",
-     "u": "https://co.computrabajo.com/trabajo-de-auxiliar-logistica",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "Auxiliar",
-     "u": "https://co.computrabajo.com/trabajo-de-auxiliar",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "Auxiliar de enfermería",
-     "u": "https://co.computrabajo.com/trabajo-de-auxiliar-de-enfermeria",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
-     "c": []
-    }
-   ],
+   "nuevas": [],
    "lista": [
     {
      "t": "Asesor/a comercial",
@@ -3385,7 +3401,7 @@
   },
   "fundacion-zoraida": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3394,7 +3410,7 @@
   },
   "fundeban": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3403,7 +3419,7 @@
   },
   "fundacion-panamericana-para-el-desarrollo-fupad": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3412,7 +3428,7 @@
   },
   "fundacion-socya": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3421,7 +3437,7 @@
   },
   "futuros-corvengentes": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -3430,7 +3446,7 @@
   },
   "fundacion-omacha": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3439,7 +3455,7 @@
   },
   "futuro-latinoamericano": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3448,7 +3464,7 @@
   },
   "fondo-patrimonio-natural": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "La página no es HTML (image/png)",
    "activas": 0,
    "pagina_cambio": false,
@@ -3457,7 +3473,7 @@
   },
   "gaia-amazonas": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3466,16 +3482,30 @@
   },
   "gender-jobs": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 0,
+   "activas": 1,
    "pagina_cambio": true,
-   "nuevas": [],
-   "lista": []
+   "nuevas": [
+    {
+     "t": "Eoi monitoring evaluation consultant support 98935",
+     "u": "https://www.afdb.org/en/consultants/eoi-monitoring-evaluation-consultant-support-98935",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    }
+   ],
+   "lista": [
+    {
+     "t": "Eoi monitoring evaluation consultant support 98935",
+     "u": "https://www.afdb.org/en/consultants/eoi-monitoring-evaluation-consultant-support-98935",
+     "l": "Remoto"
+    }
+   ]
   },
   "global-affairs-canada": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3484,7 +3514,7 @@
   },
   "futuresense-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3493,7 +3523,7 @@
   },
   "geneva-call": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3502,7 +3532,7 @@
   },
   "global-environmental-facility": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3511,7 +3541,7 @@
   },
   "giz": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3520,7 +3550,7 @@
   },
   "glasswing": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3529,7 +3559,7 @@
   },
   "global-initiative-against-transnational-organized-crime": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3538,7 +3568,7 @@
   },
   "global-partnership-for-education": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3547,46 +3577,22 @@
   },
   "global-jobs": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 10,
+   "activas": 9,
    "pagina_cambio": true,
    "nuevas": [
     {
-     "t": "Head of Programs - Asia",
-     "u": "https://www.globaljobs.org/jobs/52371-remote-singapore-the-freedom-fund-head-of-programs-asia",
+     "t": "Researcher (Chinese/English fluency) - Remote",
+     "u": "https://www.globaljobs.org/jobs/52429-covina-california-global-energy-monitor-researcher-chinese-english-fluency-remote",
      "l": "Remoto",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "EU Projects Lead (Remote)",
-     "u": "https://www.globaljobs.org/jobs/52366-belgium-global-heart-hub-eu-projects-lead-remote",
-     "l": "Remoto",
-     "f": "2026-11-23",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
-    },
-    {
-     "t": "Global Circle for Reparations & Healing - Healing Working Group Program Assistant",
-     "u": "https://www.globaljobs.org/jobs/52360-remote-new-york-the-africa-america-institute-global-circle-for-reparations-healing-working-group-program-assistant",
-     "l": "Remoto",
-     "f": "2026-11-23",
-     "c": []
     }
    ],
    "lista": [
-    {
-     "t": "Senior Philanthropy Specialist",
-     "u": "https://www.globaljobs.org/jobs/52194-rio-de-janeiro-brazil-drugs-for-neglected-diseases-initiative-dndi-senior-philanthropy-specialist",
-     "l": "Remoto"
-    },
-    {
-     "t": "Executive Director",
-     "u": "https://www.globaljobs.org/jobs/52189-remote-new-york-global-public-investment-network-gpin-executive-director",
-     "l": "Remoto"
-    },
     {
      "t": "Fisheries Policy Associate",
      "u": "https://www.globaljobs.org/jobs/52208-arlington-virginia-the-nature-conservancy-fisheries-policy-associate",
@@ -3626,12 +3632,17 @@
      "t": "Head of Programs - Asia",
      "u": "https://www.globaljobs.org/jobs/52371-remote-singapore-the-freedom-fund-head-of-programs-asia",
      "l": "Remoto"
+    },
+    {
+     "t": "Researcher (Chinese/English fluency) - Remote",
+     "u": "https://www.globaljobs.org/jobs/52429-covina-california-global-energy-monitor-researcher-chinese-english-fluency-remote",
+     "l": "Remoto"
     }
    ]
   },
   "global-charity-jobs": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3640,7 +3651,7 @@
   },
   "global-green-growth-institute-gggi": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3649,7 +3660,7 @@
   },
   "goal-honduras": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3658,7 +3669,7 @@
   },
   "government-of-canada": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3667,7 +3678,7 @@
   },
   "great-place-to-work": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3676,7 +3687,7 @@
   },
   "green-climate-fund": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3685,7 +3696,7 @@
   },
   "global-survivors-fund": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -3700,7 +3711,7 @@
   },
   "goal": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3709,7 +3720,7 @@
   },
   "heartland-alliance": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": false,
@@ -3724,16 +3735,16 @@
   },
   "helpage": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "healthnet-tpo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3742,7 +3753,7 @@
   },
   "hivos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3751,7 +3762,7 @@
   },
   "hias": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3760,7 +3771,7 @@
   },
   "ic-fundacion": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3769,7 +3780,7 @@
   },
   "humanity-inclusion": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3778,7 +3789,7 @@
   },
   "ideallist": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3787,7 +3798,7 @@
   },
   "humanity-inclusion-lac": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": true,
@@ -3807,7 +3818,7 @@
   },
   "iclei": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3816,7 +3827,7 @@
   },
   "immap": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3825,7 +3836,7 @@
   },
   "igravity": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3834,7 +3845,7 @@
   },
   "impact-initiatives": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -3843,7 +3854,7 @@
   },
   "impact-europe": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3852,16 +3863,16 @@
   },
   "fundacion-natura-panama": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "impact-linked-finance-collaborative": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Sin página de vacantes en el radar",
    "activas": 0,
    "pagina_cambio": false,
@@ -3870,7 +3881,7 @@
   },
   "impact-linked-finance-fund": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -3879,7 +3890,7 @@
   },
   "impact-opportunity": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": true,
@@ -3899,7 +3910,7 @@
   },
   "impact-source": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3908,7 +3919,7 @@
   },
   "inmensamente": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -3917,11 +3928,20 @@
   },
   "impactpool": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 22,
+   "activas": 21,
    "pagina_cambio": true,
    "nuevas": [
+    {
+     "t": "Asistente Técnico/a de Información, Orientación y Asistencia Legal (ICLA) (Quibdó-Colombia)",
+     "u": "https://www.impactpool.org/jobs/1250803",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": [
+      "Colombia"
+     ]
+    },
     {
      "t": "Asistente Superior de Proyecto (Desarrollador)",
      "u": "https://www.impactpool.org/jobs/1250565",
@@ -3984,66 +4004,6 @@
      "l": "Remoto",
      "f": "2026-11-25",
      "c": []
-    },
-    {
-     "t": "National Field Officer",
-     "u": "https://www.impactpool.org/jobs/1249588",
-     "l": "Colombia",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "National Field Officer",
-     "u": "https://www.impactpool.org/jobs/1249587",
-     "l": "Colombia",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "National Field Officer",
-     "u": "https://www.impactpool.org/jobs/1249586",
-     "l": "Colombia",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "Asistente Senior de Programas - Nutrición",
-     "u": "https://www.impactpool.org/jobs/1249567",
-     "l": "Riohacha DURACION DEL",
-     "f": "2026-11-24",
-     "c": [
-      "programas"
-     ]
-    },
-    {
-     "t": "Coordinador/a Interagencial de PEAS",
-     "u": "https://www.impactpool.org/jobs/1249565",
-     "l": "Bogota DURACION DEL",
-     "f": "2026-11-24",
-     "c": [
-      "coordinador"
-     ]
-    },
-    {
-     "t": "Integrated Management System support – Consultant | Agrovizcaya Finca Viva | Antioquia BioCompetitiva",
-     "u": "https://www.impactpool.org/jobs/1249541",
-     "l": "Colombia",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "Operations Consultant for Amazonia",
-     "u": "https://www.impactpool.org/jobs/1249537",
-     "l": "Lima, Quito, La Paz, Bogota, Paramaribo, Brasilia",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "Asistente de administración",
-     "u": "https://www.impactpool.org/jobs/1249317",
-     "l": "Colombia",
-     "f": "2026-11-23",
-     "c": []
     }
    ],
    "lista": [
@@ -4103,16 +4063,6 @@
      "l": "Bogota DURACION DEL"
     },
     {
-     "t": "Integrated Management System support – Consultant | Agrovizcaya Finca Viva | Antioquia BioCompetitiva",
-     "u": "https://www.impactpool.org/jobs/1249541",
-     "l": "Colombia"
-    },
-    {
-     "t": "Operations Consultant for Amazonia",
-     "u": "https://www.impactpool.org/jobs/1249537",
-     "l": "Lima, Quito, La Paz, Bogota, Paramaribo, Brasilia"
-    },
-    {
      "t": "Development Management Consultant",
      "u": "https://www.impactpool.org/jobs/1249758",
      "l": "Remoto"
@@ -4156,12 +4106,17 @@
      "t": "LIAISON OFFICER",
      "u": "https://www.impactpool.org/jobs/1250556",
      "l": "Colombia"
+    },
+    {
+     "t": "Asistente Técnico/a de Información, Orientación y Asistencia Legal (ICLA) (Quibdó-Colombia)",
+     "u": "https://www.impactpool.org/jobs/1250803",
+     "l": "Colombia"
     }
    ]
   },
   "innovations-for-poverty-action-ipa": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 4,
    "pagina_cambio": true,
@@ -4191,7 +4146,7 @@
   },
   "instiglio": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4200,7 +4155,7 @@
   },
   "instituto-capaz": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4209,10 +4164,10 @@
   },
   "instituto-amazonico-de-investigaciones-cientificas-sinchi": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://sinchi.org.co/convocatorias",
    "activas": 789,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": [
     {
@@ -4419,7 +4374,7 @@
   },
   "instituto-holandes-para-la-democracia-multipartidaria-nimd": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": false,
@@ -4439,7 +4394,7 @@
   },
   "indev-jobs": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 4,
    "pagina_cambio": false,
@@ -4469,7 +4424,7 @@
   },
   "instituto-igarape": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4478,16 +4433,16 @@
   },
   "idh-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "inter-agency-network-for-education-in-emergencies-inee": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4496,7 +4451,7 @@
   },
   "international-center-for-transitional-justice": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.ictj.org/es/ofertas-de-empleo-0",
    "activas": 0,
    "pagina_cambio": false,
@@ -4505,7 +4460,7 @@
   },
   "instituto-sociambiental": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -4514,7 +4469,7 @@
   },
   "interaction": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4523,7 +4478,7 @@
   },
   "international-commission-on-missing-persons": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://icmp.int/about-icmp/working-for-icmp/",
    "activas": 0,
    "pagina_cambio": false,
@@ -4532,7 +4487,7 @@
   },
   "international-crisis-group": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -4541,7 +4496,7 @@
   },
   "insuco": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4550,16 +4505,16 @@
   },
   "international-commission-of-jurists": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "international-federation-of-red-cross-and-red-crescent-societies-ifrc": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -4568,7 +4523,7 @@
   },
   "international-federation-for-human-rights-fidh": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4577,11 +4532,18 @@
   },
   "international-development-ngo-jobs": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 28,
+   "activas": 23,
    "pagina_cambio": false,
    "nuevas": [
+    {
+     "t": "IT Assistant",
+     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=322471",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
     {
      "t": "Regional Consultant",
      "u": "https://devnetjobs.org/jobdescription.aspx?job_id=322272",
@@ -4667,49 +4629,9 @@
      "l": "TELECOMMUTE",
      "f": "2026-11-25",
      "c": []
-    },
-    {
-     "t": "Tech Consultant - Safe Tech Lived Experience Council",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=322046",
-     "l": "Remoto",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "Consultant - Data Protection and Privacy Specialist, AI Systems",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=322039",
-     "l": "Remoto",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "Food Technology Manager - Micronutrient Premixes, Food Quality and Safety",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321951",
-     "l": "TELECOMMUTE",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "Director, Advocacy & Communications",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321925",
-     "l": "TELECOMMUTE",
-     "f": "2026-11-23",
-     "c": []
-    },
-    {
-     "t": "TBIP Cloud and AI Strategic Communications Specialist",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321920",
-     "l": "TELECOMMUTE",
-     "f": "2026-11-23",
-     "c": []
     }
    ],
    "lista": [
-    {
-     "t": "Asesor/A Técnico/A Senior De Educación",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=316946",
-     "l": "Colombia"
-    },
     {
      "t": "Roster - Cybersecurity Programme Consultant",
      "u": "https://devnetjobs.org/jobdescription.aspx?job_id=318703",
@@ -4741,38 +4663,13 @@
      "l": "TELECOMMUTE"
     },
     {
-     "t": "Design Consultancy",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321065",
-     "l": "TELECOMMUTE"
-    },
-    {
-     "t": "Equals Partnership Coordination and Communications Consultant",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321561",
-     "l": "Remoto"
-    },
-    {
      "t": "Senior Manager, Corporate Accounting",
      "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321661",
      "l": "TELECOMMUTE"
     },
     {
-     "t": "Global Coordination Manager, Executive Office",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321835",
-     "l": "Colombia"
-    },
-    {
-     "t": "Food Technology Manager - Micronutrient Premixes, Food Quality and Safety",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321951",
-     "l": "TELECOMMUTE"
-    },
-    {
      "t": "Director, Advocacy & Communications",
      "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321925",
-     "l": "TELECOMMUTE"
-    },
-    {
-     "t": "TBIP Cloud and AI Strategic Communications Specialist",
-     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=321920",
      "l": "TELECOMMUTE"
     },
     {
@@ -4844,12 +4741,17 @@
      "t": "Financial Manager",
      "u": "https://devnetjobs.org/jobdescription.aspx?job_id=322027",
      "l": "TELECOMMUTE"
+    },
+    {
+     "t": "IT Assistant",
+     "u": "https://devnetjobs.org/jobdescription.aspx?job_id=322471",
+     "l": "Remoto"
     }
    ]
   },
   "global-landscapes-forum-glf": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -4874,7 +4776,7 @@
   },
   "international-rescue-committee": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4883,11 +4785,20 @@
   },
   "internet-society": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 2,
+   "activas": 3,
    "pagina_cambio": true,
    "nuevas": [
+    {
+     "t": "Program Coordinator",
+     "u": "https://internetsociety.bamboohr.com/careers/348",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": [
+      "coordinator"
+     ]
+    },
     {
      "t": "Associate Program Officer I, Community",
      "u": "https://internetsociety.bamboohr.com/careers/350",
@@ -4906,12 +4817,17 @@
      "t": "Associate Program Officer I, Community",
      "u": "https://internetsociety.bamboohr.com/careers/350",
      "l": "Remoto"
+    },
+    {
+     "t": "Program Coordinator",
+     "u": "https://internetsociety.bamboohr.com/careers/348",
+     "l": "Remoto"
     }
    ]
   },
   "international-finance-facility-for-education-iffed": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4920,7 +4836,7 @@
   },
   "international-union-for-conservation-of-nature-and-natural-resources": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -4929,7 +4845,7 @@
   },
   "internews": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -4938,7 +4854,7 @@
   },
   "international-justice-mission": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Lector workday falló (HTTPError); se usó el detector genérico. La página no es HTML (application/json)",
    "activas": 0,
    "pagina_cambio": false,
@@ -4947,7 +4863,7 @@
   },
   "iom": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.iom.int/careers",
    "activas": 0,
    "pagina_cambio": false,
@@ -4956,55 +4872,142 @@
   },
   "israaid-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "human-rights-careers": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 2,
+   "activas": 5,
    "pagina_cambio": true,
    "nuevas": [
+    {
+     "t": "Fundraising Officer",
+     "u": "https://jobs.humanrightscareers.com/job/fundraising-officer-86389",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Senior Analyst, Türkiye",
+     "u": "https://jobs.humanrightscareers.com/job/senior-analyst-turkiye-86382",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Director of Finance",
+     "u": "https://jobs.humanrightscareers.com/job/director-of-finance-86381",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "IT Assistant",
+     "u": "https://jobs.humanrightscareers.com/job/it-assistant-86379",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
     {
      "t": "BHR Project Director",
      "u": "https://jobs.humanrightscareers.com/job/bhr-project-director-86369",
      "l": "Remoto",
      "f": "2026-11-30",
      "c": []
-    },
-    {
-     "t": "Head of Media",
-     "u": "https://jobs.humanrightscareers.com/job/head-of-media-86360",
-     "l": "Remoto",
-     "f": "2026-11-27",
-     "c": []
     }
    ],
    "lista": [
     {
-     "t": "Head of Media",
-     "u": "https://jobs.humanrightscareers.com/job/head-of-media-86360",
+     "t": "BHR Project Director",
+     "u": "https://jobs.humanrightscareers.com/job/bhr-project-director-86369",
      "l": "Remoto"
     },
     {
-     "t": "BHR Project Director",
-     "u": "https://jobs.humanrightscareers.com/job/bhr-project-director-86369",
+     "t": "Fundraising Officer",
+     "u": "https://jobs.humanrightscareers.com/job/fundraising-officer-86389",
+     "l": "Remoto"
+    },
+    {
+     "t": "Senior Analyst, Türkiye",
+     "u": "https://jobs.humanrightscareers.com/job/senior-analyst-turkiye-86382",
+     "l": "Remoto"
+    },
+    {
+     "t": "Director of Finance",
+     "u": "https://jobs.humanrightscareers.com/job/director-of-finance-86381",
+     "l": "Remoto"
+    },
+    {
+     "t": "IT Assistant",
+     "u": "https://jobs.humanrightscareers.com/job/it-assistant-86379",
      "l": "Remoto"
     }
    ]
   },
   "jobs-to-apply": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 8,
+   "activas": 13,
    "pagina_cambio": true,
    "nuevas": [
+    {
+     "t": "Senior Development Manager",
+     "u": "https://jobstoapply.com/opportunities/994/senior-development-manager",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Senior Program Officer, Sub-Saharan Africa (SSA)",
+     "u": "https://jobstoapply.com/opportunities/990/senior-program-officer-sub-saharan-africa-ssa",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Regional Operations Specialist – Americas",
+     "u": "https://jobstoapply.com/opportunities/989/regional-operations-specialist-americas",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Program Delivery Coordinator (Contract)",
+     "u": "https://jobstoapply.com/opportunities/988/program-delivery-coordinator-contract",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": [
+      "coordinator"
+     ]
+    },
+    {
+     "t": "Researcher (Chinese/English Fluency)",
+     "u": "https://jobstoapply.com/opportunities/987/researcher-chineseenglish-fluency",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Global Energy Monitor",
+     "u": "https://jobstoapply.com/?board=jobs&organization=Global+Energy+Monitor",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
+    {
+     "t": "Senior Research Manager, Emergency Cash",
+     "u": "https://jobstoapply.com/opportunities/986/senior-research-manager-emergency-cash",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    },
     {
      "t": "Head of Programs / Chief Program Officer",
      "u": "https://jobstoapply.com/opportunities/982/head-of-programs-chief-program-officer",
@@ -5048,31 +5051,10 @@
      "l": "Remoto",
      "f": "2026-11-27",
      "c": []
-    },
-    {
-     "t": "Director/Associate Director of Communications",
-     "u": "https://jobstoapply.com/opportunities/956/directorassociate-director-of-communications",
-     "l": "Remoto",
-     "f": "2026-11-27",
-     "c": []
-    },
-    {
-     "t": "GLFx Coordinator",
-     "u": "https://jobstoapply.com/opportunities/949/glfx-coordinator",
-     "l": "Remoto",
-     "f": "2026-11-25",
-     "c": [
-      "coordinator"
-     ]
     }
    ],
    "lista": [
     {
-     "t": "GLFx Coordinator",
-     "u": "https://jobstoapply.com/opportunities/949/glfx-coordinator",
-     "l": "Remoto"
-    },
-    {
      "t": "Project Coordinator",
      "u": "https://jobstoapply.com/opportunities/958/project-coordinator",
      "l": "Remoto"
@@ -5080,11 +5062,6 @@
     {
      "t": "Digital Communications Officer",
      "u": "https://jobstoapply.com/opportunities/957/digital-communications-officer",
-     "l": "Remoto"
-    },
-    {
-     "t": "Director/Associate Director of Communications",
-     "u": "https://jobstoapply.com/opportunities/956/directorassociate-director-of-communications",
      "l": "Remoto"
     },
     {
@@ -5105,13 +5082,48 @@
     {
      "t": "Systems, Knowledge Management & Procurement Officer",
      "u": "https://jobstoapply.com/opportunities/978/systems-knowledge-management-procurement-officer",
+     "l": "Remoto"
+    },
+    {
+     "t": "Senior Development Manager",
+     "u": "https://jobstoapply.com/opportunities/994/senior-development-manager",
+     "l": "Remoto"
+    },
+    {
+     "t": "Senior Program Officer, Sub-Saharan Africa (SSA)",
+     "u": "https://jobstoapply.com/opportunities/990/senior-program-officer-sub-saharan-africa-ssa",
+     "l": "Remoto"
+    },
+    {
+     "t": "Regional Operations Specialist – Americas",
+     "u": "https://jobstoapply.com/opportunities/989/regional-operations-specialist-americas",
+     "l": "Remoto"
+    },
+    {
+     "t": "Program Delivery Coordinator (Contract)",
+     "u": "https://jobstoapply.com/opportunities/988/program-delivery-coordinator-contract",
+     "l": "Remoto"
+    },
+    {
+     "t": "Researcher (Chinese/English Fluency)",
+     "u": "https://jobstoapply.com/opportunities/987/researcher-chineseenglish-fluency",
+     "l": "Remoto"
+    },
+    {
+     "t": "Global Energy Monitor",
+     "u": "https://jobstoapply.com/?board=jobs&organization=Global+Energy+Monitor",
+     "l": "Remoto"
+    },
+    {
+     "t": "Senior Research Manager, Emergency Cash",
+     "u": "https://jobstoapply.com/opportunities/986/senior-research-manager-emergency-cash",
      "l": "Remoto"
     }
    ]
   },
   "jacobs-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5120,7 +5132,7 @@
   },
   "johnson-johnson": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -5129,7 +5141,7 @@
   },
   "intersos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5138,21 +5150,11 @@
   },
   "international-ngo-safety-organization": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
-   "nuevas": [
-    {
-     "t": "Oficial de Finanzas – Colombia (Puesto nacional)",
-     "u": "https://ngosafety.org/vacancies/oficial-de-finanzas-colombia-puesto-nacional-2/7270",
-     "l": "Colombia",
-     "f": "2026-11-23",
-     "c": [
-      "Colombia"
-     ]
-    }
-   ],
+   "nuevas": [],
    "lista": [
     {
      "t": "Oficial de Finanzas – Colombia (Puesto nacional)",
@@ -5163,7 +5165,7 @@
   },
   "kiva": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 3,
    "pagina_cambio": true,
@@ -5188,7 +5190,7 @@
   },
   "konrad-adenauer-stiftung": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.kas.de/es/web/guest/vacantes",
    "activas": 0,
    "pagina_cambio": false,
@@ -5197,7 +5199,7 @@
   },
   "la-mata-del-trabajo": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -5206,7 +5208,7 @@
   },
   "jobs-for-planet": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5215,7 +5217,7 @@
   },
   "latino-community-foundation": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://latinocf.org/who-we-are/employment/",
    "activas": 0,
    "pagina_cambio": false,
@@ -5224,7 +5226,7 @@
   },
   "kresge-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5233,7 +5235,7 @@
   },
   "limpal-colombia": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -5242,7 +5244,7 @@
   },
   "linc": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5251,7 +5253,7 @@
   },
   "ipam-amazonia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5260,7 +5262,7 @@
   },
   "lundin-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5269,7 +5271,7 @@
   },
   "luminate-group": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5278,7 +5280,7 @@
   },
   "la-coordinadora-de-organizaciones-para-el-desarrollo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -5287,32 +5289,25 @@
   },
   "lumos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "matteria": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 10,
+   "activas": 9,
    "pagina_cambio": true,
    "nuevas": [
     {
-     "t": "Dirección de Crecimiento y Mercadeo",
-     "u": "https://jobs.matteria.co/es/jobs/745311-direccion-de-crecimiento-y-mercadeo",
+     "t": "Agricultural Production Lead – Diversified Crops - Ball SB",
+     "u": "https://jobs.matteria.co/jobs/751049-agricultural-production-lead-diversified-crops-ball-sb",
      "l": "Colombia",
-     "f": "2026-11-25",
-     "c": []
-    },
-    {
-     "t": "Dirección de Educación Continuada y Extensión",
-     "u": "https://jobs.matteria.co/es/jobs/745204-direccion-de-educacion-continuada-y-extension",
-     "l": "Colombia",
-     "f": "2026-11-24",
+     "f": "2026-12-02",
      "c": []
     }
    ],
@@ -5333,8 +5328,8 @@
      "l": "Colombia (organización colombiana)"
     },
     {
-     "t": "Kariny Franco Consultora Asociada",
-     "u": "https://jobs.matteria.co/en/people/2138-kariny-franco",
+     "t": "Mariajosé Pajares Product Manager",
+     "u": "https://jobs.matteria.co/en/people/1996-mariajose-pajares",
      "l": "Colombia (organización colombiana)"
     },
     {
@@ -5343,13 +5338,13 @@
      "l": "Colombia (organización colombiana)"
     },
     {
-     "t": "Rafael Achondo Executive Director",
-     "u": "https://jobs.matteria.co/en/people/1926-rafael-achondo",
+     "t": "Monique Gomes Consultora Associada",
+     "u": "https://jobs.matteria.co/en/people/2237-monique-gomes",
      "l": "Colombia (organización colombiana)"
     },
     {
-     "t": "Valentina Zavala Sáenz Associate Consultant",
-     "u": "https://jobs.matteria.co/en/people/1919-valentina-zavala-saenz",
+     "t": "Rafael Achondo Executive Director",
+     "u": "https://jobs.matteria.co/en/people/1926-rafael-achondo",
      "l": "Colombia (organización colombiana)"
     },
     {
@@ -5358,20 +5353,15 @@
      "l": "Colombia (organización colombiana)"
     },
     {
-     "t": "Dirección de Educación Continuada y Extensión",
-     "u": "https://jobs.matteria.co/es/jobs/745204-direccion-de-educacion-continuada-y-extension",
-     "l": "Colombia"
-    },
-    {
-     "t": "Dirección de Crecimiento y Mercadeo",
-     "u": "https://jobs.matteria.co/es/jobs/745311-direccion-de-crecimiento-y-mercadeo",
+     "t": "Agricultural Production Lead – Diversified Crops - Ball SB",
+     "u": "https://jobs.matteria.co/jobs/751049-agricultural-production-lead-diversified-crops-ball-sb",
      "l": "Colombia"
     }
    ]
   },
   "lutheran-world-federation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5380,7 +5370,7 @@
   },
   "mag-mines-advisory-group": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -5389,16 +5379,16 @@
   },
   "mas-oportunidades": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": false,
+   "pagina_cambio": true,
    "nuevas": [],
    "lista": []
   },
   "lala-latin-american-leadership-academy": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5407,7 +5397,7 @@
   },
   "make-sense": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -5416,7 +5406,7 @@
   },
   "juntos-construyendo-futuro": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5425,7 +5415,7 @@
   },
   "medical-teams": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5434,7 +5424,7 @@
   },
   "mercy-corps": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 7,
    "pagina_cambio": true,
@@ -5479,7 +5469,7 @@
   },
   "mercy-corps-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "No se pudo abrir con navegador: Error",
    "activas": 0,
    "pagina_cambio": false,
@@ -5488,7 +5478,7 @@
   },
   "medicos-del-mundo-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 8,
    "pagina_cambio": true,
@@ -5538,7 +5528,7 @@
   },
   "ministerio-de-educacion-nacional": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 20,
    "pagina_cambio": true,
@@ -5548,13 +5538,6 @@
      "u": "https://www.mineducacion.gov.co/portal/salaprensa/Calendario-de-actividades-y-eventos/432081:III-Convocatoria-Estrategias-para-promover-la-permanencia-en-educacion-superior-en-el-marco-del-CONPES-4122-y-el-Contrato-de-Prestamo-no-5850-OC-CO",
      "l": "Colombia (organización colombiana)",
      "f": "2026-11-26",
-     "c": []
-    },
-    {
-     "t": "Convocatoria para la selección de oferentes de formación continua en Centros de Interés en Lengua Extranjera-CILE para Docentes en inglés, francés y portugués",
-     "u": "https://www.mineducacion.gov.co/portal/salaprensa/Calendario-de-actividades-y-eventos/432001:Convocatoria-para-la-seleccion-de-oferentes-de-formacion-continua-en-Centros-de-Interes-en-Lengua-Extranjera-CILE-para-Docentes-en-ingles-frances-y-portugues",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-23",
      "c": []
     }
    ],
@@ -5663,7 +5646,7 @@
   },
   "medicos-del-mundo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -5672,7 +5655,7 @@
   },
   "medicos-sin-fronteras": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -5681,7 +5664,7 @@
   },
   "mision-de-observacion-electoral": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 9,
    "pagina_cambio": false,
@@ -5736,7 +5719,7 @@
   },
   "nap-global-network": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5745,7 +5728,7 @@
   },
   "national-audubon-society": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5754,7 +5737,7 @@
   },
   "natural-resources-defense-council-nrdc": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5763,7 +5746,7 @@
   },
   "mott-macdonald": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -5772,7 +5755,7 @@
   },
   "national-endowment-for-democracy-ned": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5781,7 +5764,7 @@
   },
   "msi": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5789,17 +5772,31 @@
    "lista": []
   },
   "net-impact": {
-   "estado": "error",
-   "revision": "2026-11-30 19:07",
-   "nota": "ReadTimeout: HTTPSConnectionPool(host='careers.netimpact.org', port=443): Read timed out. (read timeout=25)",
-   "activas": 0,
-   "pagina_cambio": false,
-   "nuevas": [],
-   "lista": []
+   "estado": "ok",
+   "revision": "2026-12-02 04:05",
+   "nota": "",
+   "activas": 1,
+   "pagina_cambio": true,
+   "nuevas": [
+    {
+     "t": "Director, Forced Labor & Human ...",
+     "u": "https://careers.netimpact.org/job/director-forced-labor-human--0112",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
+    }
+   ],
+   "lista": [
+    {
+     "t": "Director, Forced Labor & Human ...",
+     "u": "https://careers.netimpact.org/job/director-forced-labor-human--0112",
+     "l": "Remoto"
+    }
+   ]
   },
   "nesst": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5808,7 +5805,7 @@
   },
   "ngo-tenders": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 4,
    "pagina_cambio": true,
@@ -5838,7 +5835,7 @@
   },
   "observatorio-do-clima": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Sin página de vacantes en el radar",
    "activas": 0,
    "pagina_cambio": false,
@@ -5847,7 +5844,7 @@
   },
   "norwegian-people-s-aid": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5856,7 +5853,7 @@
   },
   "oak-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5865,7 +5862,7 @@
   },
   "oim-colombia": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://colombia.iom.int/es/vacantes",
    "activas": 0,
    "pagina_cambio": false,
@@ -5874,7 +5871,7 @@
   },
   "oficina-internacional-de-los-derechos-del-nino-ibcr": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5883,7 +5880,7 @@
   },
   "onu": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://careers.un.org/lbw/Home.aspx",
    "activas": 0,
    "pagina_cambio": false,
@@ -5892,7 +5889,7 @@
   },
   "one-drop-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5901,18 +5898,11 @@
   },
   "onpurpose-careers": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 2,
+   "activas": 1,
    "pagina_cambio": true,
    "nuevas": [
-    {
-     "t": "Director Global Marketing Integration JR104454",
-     "u": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Washington-DC/Director--Global-Marketing-Integration_JR104454",
-     "l": "Remoto",
-     "f": "2026-11-26",
-     "c": []
-    },
     {
      "t": "2234df85f579 appleseed behavioral researcher strategist",
      "u": "https://appleseed.breezy.hr/p/2234df85f579-appleseed-behavioral-researcher-strategist",
@@ -5926,17 +5916,12 @@
      "t": "2234df85f579 appleseed behavioral researcher strategist",
      "u": "https://appleseed.breezy.hr/p/2234df85f579-appleseed-behavioral-researcher-strategist",
      "l": "Remoto"
-    },
-    {
-     "t": "Director Global Marketing Integration JR104454",
-     "u": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remote-Washington-DC/Director--Global-Marketing-Integration_JR104454",
-     "l": "Remoto"
     }
    ]
   },
   "opcion-legal": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5945,7 +5930,7 @@
   },
   "onu-habitat": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": true,
@@ -5965,7 +5950,7 @@
   },
   "oportunidades-laborales": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -5974,7 +5959,7 @@
   },
   "open-society-foundations": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5983,7 +5968,7 @@
   },
   "organizacion-de-estados-iberoamericanos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -5992,7 +5977,7 @@
   },
   "organizacion-de-los-estados-americanos-oea": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.oas.org/dhrs/dhr/employment_opportunities.asp",
    "activas": 0,
    "pagina_cambio": false,
@@ -6001,7 +5986,7 @@
   },
   "oxfam-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6010,7 +5995,7 @@
   },
   "oxfam": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6019,7 +6004,7 @@
   },
   "oxfam-lac": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6028,7 +6013,7 @@
   },
   "pact": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6037,7 +6022,7 @@
   },
   "oxfam-intermon": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6046,7 +6031,7 @@
   },
   "pan-american-development-foundation-padf": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -6055,7 +6040,7 @@
   },
   "open-igo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6064,7 +6049,7 @@
   },
   "panagora": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6072,9 +6057,9 @@
    "lista": []
   },
   "parque-explora": {
-   "estado": "ok",
-   "revision": "2026-11-30 19:07",
-   "nota": "",
+   "estado": "error",
+   "revision": "2026-12-02 04:05",
+   "nota": "HTTPError: 504 Server Error: Gateway Time-out for url: https://www.magneto365.com/co/empresas/corporacion-parque-explora/empleos?q=corporacion+parque+explora",
    "activas": 1,
    "pagina_cambio": true,
    "nuevas": [
@@ -6096,7 +6081,7 @@
   },
   "path": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6105,7 +6090,7 @@
   },
   "observatorio-de-la-universidad-colombiana": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -6120,7 +6105,7 @@
   },
   "partners-of-the-americas": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6129,7 +6114,7 @@
   },
   "pathways-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6138,7 +6123,7 @@
   },
   "pcdn-impact-ai": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6147,7 +6132,7 @@
   },
   "philanthrosee": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6156,118 +6141,56 @@
   },
   "pcdn": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 8,
+   "activas": 3,
    "pagina_cambio": true,
    "nuevas": [
     {
-     "t": "Senior Research Manager, Emergency Cash (Remote)",
-     "u": "https://jobs.pcdn.global/jobs/senior-research-manager-emergency-cash-remote-a0167469",
+     "t": "Researcher (Chinese/English fluency) - Remote",
+     "u": "https://jobs.pcdn.global/jobs/researcher-chinese-english-fluency-remote-b6648567",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
     },
     {
-     "t": "COO (Chief Operating Officer)",
-     "u": "https://jobs.pcdn.global/jobs/coo-chief-operating-officer-3cc07c46",
+     "t": "Strategic Fundraising Products Manager",
+     "u": "https://jobs.pcdn.global/jobs/strategic-fundraising-products-manager-ba4d5df7",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": []
     },
     {
-     "t": "Digital Communications Associate",
-     "u": "https://jobs.pcdn.global/jobs/digital-communications-associate-060464a3",
+     "t": "Strategic Fundraising Products Senior Officer",
+     "u": "https://jobs.pcdn.global/jobs/strategic-fundraising-products-senior-officer-81f7bb0b",
      "l": "Remoto",
-     "f": "2026-11-30",
-     "c": []
-    },
-    {
-     "t": "Temporary Senior Insights Analyst, Collaborative Journalism",
-     "u": "https://jobs.pcdn.global/jobs/temporary-senior-insights-analyst-collaborative-journalism-0c64d888",
-     "l": "Remoto",
-     "f": "2026-11-30",
-     "c": []
-    },
-    {
-     "t": "Senior Insights Analyst, Content",
-     "u": "https://jobs.pcdn.global/jobs/senior-insights-analyst-content-08a5a6a3",
-     "l": "Remoto",
-     "f": "2026-11-30",
-     "c": []
-    },
-    {
-     "t": "Senior Manager, Maternal, Child Health and Nutrition - 1 Year FTC",
-     "u": "https://jobs.pcdn.global/jobs/senior-manager-maternal-child-health-and-nutrition-1-year-ftc-213379e9",
-     "l": "Remoto",
-     "f": "2026-11-30",
-     "c": []
-    },
-    {
-     "t": "Senior Digital Marketing Specialist",
-     "u": "https://jobs.pcdn.global/jobs/senior-digital-marketing-specialist-d9dcd101",
-     "l": "The job is remote (based in the MENA region)",
-     "f": "2026-11-30",
-     "c": [
-      "remote"
-     ]
-    },
-    {
-     "t": "Temporary Insights Analyst, Data Systems",
-     "u": "https://jobs.pcdn.global/jobs/temporary-insights-analyst-data-systems-b08ac230",
-     "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": []
     }
    ],
    "lista": [
     {
-     "t": "Senior Research Manager, Emergency Cash (Remote)",
-     "u": "https://jobs.pcdn.global/jobs/senior-research-manager-emergency-cash-remote-a0167469",
+     "t": "Researcher (Chinese/English fluency) - Remote",
+     "u": "https://jobs.pcdn.global/jobs/researcher-chinese-english-fluency-remote-b6648567",
      "l": "Remoto"
     },
     {
-     "t": "COO (Chief Operating Officer)",
-     "u": "https://jobs.pcdn.global/jobs/coo-chief-operating-officer-3cc07c46",
+     "t": "Strategic Fundraising Products Manager",
+     "u": "https://jobs.pcdn.global/jobs/strategic-fundraising-products-manager-ba4d5df7",
      "l": "Remoto"
     },
     {
-     "t": "Digital Communications Associate",
-     "u": "https://jobs.pcdn.global/jobs/digital-communications-associate-060464a3",
-     "l": "Remoto"
-    },
-    {
-     "t": "Temporary Senior Insights Analyst, Collaborative Journalism",
-     "u": "https://jobs.pcdn.global/jobs/temporary-senior-insights-analyst-collaborative-journalism-0c64d888",
-     "l": "Remoto"
-    },
-    {
-     "t": "Senior Insights Analyst, Content",
-     "u": "https://jobs.pcdn.global/jobs/senior-insights-analyst-content-08a5a6a3",
-     "l": "Remoto"
-    },
-    {
-     "t": "Senior Manager, Maternal, Child Health and Nutrition - 1 Year FTC",
-     "u": "https://jobs.pcdn.global/jobs/senior-manager-maternal-child-health-and-nutrition-1-year-ftc-213379e9",
-     "l": "Remoto"
-    },
-    {
-     "t": "Senior Digital Marketing Specialist",
-     "u": "https://jobs.pcdn.global/jobs/senior-digital-marketing-specialist-d9dcd101",
-     "l": "The job is remote (based in the MENA region)"
-    },
-    {
-     "t": "Temporary Insights Analyst, Data Systems",
-     "u": "https://jobs.pcdn.global/jobs/temporary-insights-analyst-data-systems-b08ac230",
+     "t": "Strategic Fundraising Products Senior Officer",
+     "u": "https://jobs.pcdn.global/jobs/strategic-fundraising-products-senior-officer-81f7bb0b",
      "l": "Remoto"
     }
    ]
   },
   "peace-brigades-international-colombia-pbi": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://pbicolombia.org/es/quieres-ser-brigadista/convocatorias",
    "activas": 2,
    "pagina_cambio": false,
@@ -6287,7 +6210,7 @@
   },
   "platzi": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 4,
    "pagina_cambio": false,
@@ -6317,7 +6240,7 @@
   },
   "pnud": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -6326,7 +6249,7 @@
   },
   "mision-de-apoyo-al-proceso-de-paz-en-colombia-mapp-oea": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6335,7 +6258,7 @@
   },
   "pnud-colombia-vacantes": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.undp.org/es/colombia/convocatorias-laborales",
    "activas": 0,
    "pagina_cambio": false,
@@ -6344,7 +6267,7 @@
   },
   "plan-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6353,7 +6276,7 @@
   },
   "philea-philanthropy-europe-association": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6362,11 +6285,18 @@
   },
   "profamilia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 15,
+   "activas": 16,
    "pagina_cambio": true,
    "nuevas": [
+    {
+     "t": "Auxiliar de Enfermería Barranquilla",
+     "u": "https://asociacion-profamilia.pandape.computrabajo.com/Detail/14335500",
+     "l": "Colombia",
+     "f": "2026-12-02",
+     "c": []
+    },
     {
      "t": "Analista de Ejecución y Monitoreo Bogotá",
      "u": "https://asociacion-profamilia.pandape.computrabajo.com/Detail/14323491",
@@ -6428,20 +6358,6 @@
      "u": "https://asociacion-profamilia.pandape.computrabajo.com/Detail/14283973",
      "l": "Colombia",
      "f": "2026-11-25",
-     "c": []
-    },
-    {
-     "t": "Practicante Universitario Fondo de Empleados",
-     "u": "https://asociacion-profamilia.pandape.computrabajo.com/Detail/14272795",
-     "l": "Colombia (organización colombiana)",
-     "f": "2026-11-24",
-     "c": []
-    },
-    {
-     "t": "Auxiliar de Enfermeria Tunja",
-     "u": "https://asociacion-profamilia.pandape.computrabajo.com/Detail/14271212",
-     "l": "Colombia",
-     "f": "2026-11-24",
      "c": []
     }
    ],
@@ -6520,21 +6436,26 @@
      "t": "Profesional de Enfermería Sabaneta",
      "u": "https://asociacion-profamilia.pandape.computrabajo.com/Detail/14317806",
      "l": "Colombia (organización colombiana)"
+    },
+    {
+     "t": "Auxiliar de Enfermería Barranquilla",
+     "u": "https://asociacion-profamilia.pandape.computrabajo.com/Detail/14335500",
+     "l": "Colombia"
     }
    ]
   },
   "project-hope": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "premiere-urgence": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6543,7 +6464,7 @@
   },
   "porticus": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6552,7 +6473,7 @@
   },
   "prosper-global": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 7,
    "pagina_cambio": true,
@@ -6597,7 +6518,7 @@
   },
   "rainforest-alliance": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6606,7 +6527,7 @@
   },
   "purposephil-career": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 7,
    "pagina_cambio": true,
@@ -6630,13 +6551,6 @@
      "u": "https://www.purposephilcareer.com/jobs/830253304-head-of-engagement-global-economic-systems-change-initiative-contract-for-services",
      "l": "Remoto",
      "f": "2026-11-27",
-     "c": []
-    },
-    {
-     "t": "Senior Program Officer, Sub-Saharan Africa (SSA)",
-     "u": "https://www.purposephilcareer.com/jobs/824581193-senior-program-officer-sub-saharan-africa-ssa",
-     "l": "Remoto",
-     "f": "2026-11-24",
      "c": []
     }
    ],
@@ -6680,7 +6594,7 @@
   },
   "pnud-colombia-consultoria": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.undp.org/es/colombia/adquisiciones",
    "activas": 0,
    "pagina_cambio": false,
@@ -6689,7 +6603,7 @@
   },
   "red-papaz": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.redpapaz.org/red-papaz-2/trabaje-con-nosotros/",
    "activas": 0,
    "pagina_cambio": false,
@@ -6698,7 +6612,7 @@
   },
   "red-adelco": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": true,
@@ -6718,7 +6632,7 @@
   },
   "protection-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6727,7 +6641,7 @@
   },
   "refugiados-unidos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6736,7 +6650,7 @@
   },
   "red-nacional-de-organismos-civiles-de-derechos-humanos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6745,7 +6659,7 @@
   },
   "red-sea-executive-search": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": false,
@@ -6760,7 +6674,7 @@
   },
   "ret-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6769,7 +6683,7 @@
   },
   "rif-refugee-investment-facility": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Red social o grupo (no se rastrea; revisar manualmente)",
    "activas": 0,
    "pagina_cambio": false,
@@ -6778,7 +6692,7 @@
   },
   "restless-development": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6787,79 +6701,70 @@
   },
   "remote-jobs-opportunities": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 8,
+   "activas": 7,
    "pagina_cambio": true,
    "nuevas": [
     {
-     "t": "Global Rights Compliance hiring Business & Human Rights Project Director | Fully Remote Opportunity | Apply by 11 December 2026",
-     "u": "https://remotejobsopportunities.com/human-60",
+     "t": "ProVeg International seeks Head of Finance / Finance Controller – Remote|Apply by 12 Dec 2026",
+     "u": "https://remotejobsopportunities.com/finance-53",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
     },
     {
-     "t": "Global Rights Compliance hiring IT Assistant | Fully Remote IT Support Opportunity | Apply by 14 December 2026",
-     "u": "https://remotejobsopportunities.com/support-3",
+     "t": "Teach For All seeks Regional Operations Specialist – Remote Job Across 10 Countries|Apply Now",
+     "u": "https://remotejobsopportunities.com/teach-3",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
     },
     {
-     "t": "Catholic Relief Services hiring Regional Finance Analyst II, ESARO | Fully Remote Finance Job in Africa | Apply by 11 December 2026",
-     "u": "https://remotejobsopportunities.com/regional-4",
+     "t": "Day Translations Seeks Remote Customer Success Specialist – Full-Time Opportunity",
+     "u": "https://remotejobsopportunities.com/customer-2",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
     },
     {
-     "t": "Mines Advisory Group (MAG) hiring Global Remote Sensing Manager – Remote Job | Salary £48,264 Per Year|Deadline 07 Dec 2026",
-     "u": "https://remotejobsopportunities.com/mag-5",
+     "t": "Malala Fund seeks Grants Officer for Remote UK-Based Role – Earn £58,400–£64,000 Annually",
+     "u": "https://remotejobsopportunities.com/malala-4",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
     },
     {
-     "t": "Verra seeks Program Officer / Senior Program Officer, Forest Carbon – Remote Opportunity",
-     "u": "https://remotejobsopportunities.com/verra-4",
+     "t": "CloserMed seeks Medical Doctor for Fully Remote Business Operations Specialist Opportunity",
+     "u": "https://remotejobsopportunities.com/closermed",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
     },
     {
-     "t": "Achieve Test Prep hiring Sales Representative – Fully Remote | Base Salary Plus Uncapped Commission",
-     "u": "https://remotejobsopportunities.com/achieve",
+     "t": "Patrick J. McGovern Foundation seeks Digital Communications Associate | Remote Job Paying Up to $93,000 Annually",
+     "u": "https://remotejobsopportunities.com/digital-56",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
     },
     {
-     "t": "Oxfam hiring Humanitarian Safeguarding Advisor | Global Remote Opportunity|Application Deadline 07 Dec 2026",
-     "u": "https://remotejobsopportunities.com/oxfam-27",
+     "t": "African Development Bank seeks Remote Monitoring and Evaluation Consultant for Gender Equality Trust Fund – Apply by 11 December 2026",
+     "u": "https://remotejobsopportunities.com/african-5",
      "l": "Remoto",
-     "f": "2026-11-30",
-     "c": [
-      "remote"
-     ]
-    },
-    {
-     "t": "GTE hiring Senior Executive Assistant to the CEO | Fully Remote Worldwide Job Paying €2,000–€3,000 Monthly",
-     "u": "https://remotejobsopportunities.com/senior-13",
-     "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remote"
      ]
@@ -6867,50 +6772,45 @@
    ],
    "lista": [
     {
-     "t": "Global Rights Compliance hiring Business & Human Rights Project Director | Fully Remote Opportunity | Apply by 11 December 2026",
-     "u": "https://remotejobsopportunities.com/human-60",
+     "t": "ProVeg International seeks Head of Finance / Finance Controller – Remote|Apply by 12 Dec 2026",
+     "u": "https://remotejobsopportunities.com/finance-53",
      "l": "Remoto"
     },
     {
-     "t": "Global Rights Compliance hiring IT Assistant | Fully Remote IT Support Opportunity | Apply by 14 December 2026",
-     "u": "https://remotejobsopportunities.com/support-3",
+     "t": "Teach For All seeks Regional Operations Specialist – Remote Job Across 10 Countries|Apply Now",
+     "u": "https://remotejobsopportunities.com/teach-3",
      "l": "Remoto"
     },
     {
-     "t": "Catholic Relief Services hiring Regional Finance Analyst II, ESARO | Fully Remote Finance Job in Africa | Apply by 11 December 2026",
-     "u": "https://remotejobsopportunities.com/regional-4",
+     "t": "Day Translations Seeks Remote Customer Success Specialist – Full-Time Opportunity",
+     "u": "https://remotejobsopportunities.com/customer-2",
      "l": "Remoto"
     },
     {
-     "t": "Mines Advisory Group (MAG) hiring Global Remote Sensing Manager – Remote Job | Salary £48,264 Per Year|Deadline 07 Dec 2026",
-     "u": "https://remotejobsopportunities.com/mag-5",
+     "t": "Malala Fund seeks Grants Officer for Remote UK-Based Role – Earn £58,400–£64,000 Annually",
+     "u": "https://remotejobsopportunities.com/malala-4",
      "l": "Remoto"
     },
     {
-     "t": "Verra seeks Program Officer / Senior Program Officer, Forest Carbon – Remote Opportunity",
-     "u": "https://remotejobsopportunities.com/verra-4",
+     "t": "CloserMed seeks Medical Doctor for Fully Remote Business Operations Specialist Opportunity",
+     "u": "https://remotejobsopportunities.com/closermed",
      "l": "Remoto"
     },
     {
-     "t": "Achieve Test Prep hiring Sales Representative – Fully Remote | Base Salary Plus Uncapped Commission",
-     "u": "https://remotejobsopportunities.com/achieve",
+     "t": "Patrick J. McGovern Foundation seeks Digital Communications Associate | Remote Job Paying Up to $93,000 Annually",
+     "u": "https://remotejobsopportunities.com/digital-56",
      "l": "Remoto"
     },
     {
-     "t": "Oxfam hiring Humanitarian Safeguarding Advisor | Global Remote Opportunity|Application Deadline 07 Dec 2026",
-     "u": "https://remotejobsopportunities.com/oxfam-27",
-     "l": "Remoto"
-    },
-    {
-     "t": "GTE hiring Senior Executive Assistant to the CEO | Fully Remote Worldwide Job Paying €2,000–€3,000 Monthly",
-     "u": "https://remotejobsopportunities.com/senior-13",
+     "t": "African Development Bank seeks Remote Monitoring and Evaluation Consultant for Gender Equality Trust Fund – Apply by 11 December 2026",
+     "u": "https://remotejobsopportunities.com/african-5",
      "l": "Remoto"
     }
    ]
   },
   "rights-and-resources-initiative": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -6919,7 +6819,7 @@
   },
   "palladium": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -6928,7 +6828,7 @@
   },
   "ruta-n-medellin": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 9,
    "pagina_cambio": false,
@@ -6983,7 +6883,7 @@
   },
   "reliefweb": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 4,
    "pagina_cambio": false,
@@ -7008,15 +6908,6 @@
      "l": "Colombia",
      "f": "2026-11-26",
      "c": []
-    },
-    {
-     "t": "Oficial de Finanzas – Colombia (Puesto nacional)",
-     "u": "https://reliefweb.int/job/4239560/oficial-de-finanzas-colombia-puesto-nacional",
-     "l": "Colombia",
-     "f": "2026-11-23",
-     "c": [
-      "Colombia"
-     ]
     }
    ],
    "lista": [
@@ -7044,7 +6935,7 @@
   },
   "rti-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7053,7 +6944,7 @@
   },
   "save-the-children-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7062,7 +6953,7 @@
   },
   "save-the-children-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7071,7 +6962,7 @@
   },
   "sdg-impact-finance-initiative-sifi": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7080,16 +6971,16 @@
   },
   "santiago-network": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "sarape-social": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7098,7 +6989,7 @@
   },
   "sei-stockholm-environment-institute": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.sei.org/people/jobs/",
    "activas": 0,
    "pagina_cambio": false,
@@ -7107,7 +6998,7 @@
   },
   "servicio-jesuita-a-refugiados": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": false,
@@ -7122,7 +7013,7 @@
   },
   "solidaridad-network": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7130,9 +7021,9 @@
    "lista": []
   },
   "southsouthnorth-ssn": {
-   "estado": "error",
-   "revision": "2026-11-30 19:07",
-   "nota": "HTTPError: 403 Client Error: Forbidden for url: https://southsouthnorth.org/careerspage/",
+   "estado": "ok",
+   "revision": "2026-12-02 04:05",
+   "nota": "",
    "activas": 0,
    "pagina_cambio": false,
    "nuevas": [],
@@ -7140,7 +7031,7 @@
   },
   "roots-of-impact": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7149,7 +7040,7 @@
   },
   "solidarites-international": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7158,7 +7049,7 @@
   },
   "solidaridad-latam": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": true,
@@ -7178,7 +7069,7 @@
   },
   "sri": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": true,
@@ -7198,7 +7089,7 @@
   },
   "stir-education": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7207,7 +7098,7 @@
   },
   "sparkassenstiftung-alemana-latinoamerica-y-el-caribe": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7216,7 +7107,7 @@
   },
   "swiss-church-aid-heks-eper": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7225,7 +7116,7 @@
   },
   "still-i-rise": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7234,7 +7125,7 @@
   },
   "swisscontact": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7243,7 +7134,7 @@
   },
   "strategia-netherlands": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7252,7 +7143,7 @@
   },
   "terrasos": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "ConnectionError: HTTPSConnectionPool(host='en.terrasos.co', port=443): Max retries exceeded with url: /trabaja-con-nosotros (Caused by NameResolutionError(\"HTTPSConnection(host=",
    "activas": 0,
    "pagina_cambio": false,
@@ -7261,7 +7152,7 @@
   },
   "talento-verde": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 7,
    "pagina_cambio": false,
@@ -7306,7 +7197,7 @@
   },
   "teach-for-all": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7315,7 +7206,7 @@
   },
   "swefor-movimiento-sueco-por-la-reconciliacion": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -7330,7 +7221,7 @@
   },
   "terre-des-hommes-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7339,7 +7230,7 @@
   },
   "tetra-tech": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7348,7 +7239,7 @@
   },
   "the-kvinna-till-kvinna-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7357,7 +7248,7 @@
   },
   "the-halo-trust": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7366,56 +7257,16 @@
   },
   "the-impact-job": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 3,
+   "activas": 0,
    "pagina_cambio": true,
-   "nuevas": [
-    {
-     "t": "Director of Goal 2035",
-     "u": "https://www.theimpactjob.com/jobs/839010201-director-of-goal-2035",
-     "l": "Remoto",
-     "f": "2026-11-30",
-     "c": []
-    },
-    {
-     "t": "Director/Associate Director, Communications",
-     "u": "https://www.theimpactjob.com/jobs/839078884-director-associate-director-communications",
-     "l": "Remoto",
-     "f": "2026-11-30",
-     "c": []
-    },
-    {
-     "t": "Senior Software Engineer (Remote)",
-     "u": "https://www.theimpactjob.com/jobs/835082756-senior-software-engineer-remote",
-     "l": "Remoto",
-     "f": "2026-11-30",
-     "c": [
-      "remote"
-     ]
-    }
-   ],
-   "lista": [
-    {
-     "t": "Director of Goal 2035",
-     "u": "https://www.theimpactjob.com/jobs/839010201-director-of-goal-2035",
-     "l": "Remoto"
-    },
-    {
-     "t": "Director/Associate Director, Communications",
-     "u": "https://www.theimpactjob.com/jobs/839078884-director-associate-director-communications",
-     "l": "Remoto"
-    },
-    {
-     "t": "Senior Software Engineer (Remote)",
-     "u": "https://www.theimpactjob.com/jobs/835082756-senior-software-engineer-remote",
-     "l": "Remoto"
-    }
-   ]
+   "nuevas": [],
+   "lista": []
   },
   "the-lego-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7424,7 +7275,7 @@
   },
   "trabajo-humanitario": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 6,
    "pagina_cambio": true,
@@ -7483,25 +7334,61 @@
   },
   "trabajar-por-el-mundo": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 2,
+   "activas": 6,
    "pagina_cambio": true,
    "nuevas": [
     {
-     "t": "Senior Solutions Architect Operations Manager Remoto · hace 3 horas en RemotoJob",
-     "u": "https://remotojob.com/oferta/senior-solutions-architect-operations-manager-gitlab",
+     "t": "Senior Compensation Analyst Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/senior-compensation-analyst-tailscale",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
      "c": [
       "remoto"
      ]
     },
     {
-     "t": "Customer Success Manager Remoto · hace 4 horas en RemotoJob",
-     "u": "https://remotojob.com/oferta/customer-success-manager-airtable",
+     "t": "Software Engineer, Infrastructure Engineering Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/software-engineer-infrastructure-engineering-reddit",
      "l": "Remoto",
-     "f": "2026-11-30",
+     "f": "2026-12-02",
+     "c": [
+      "remoto"
+     ]
+    },
+    {
+     "t": "Software Engineer, Content Platform Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/software-engineer-content-platform-reddit",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": [
+      "remoto"
+     ]
+    },
+    {
+     "t": "Staff Android Engineer, Android Platform Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/staff-android-engineer-android-platform-reddit",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": [
+      "remoto"
+     ]
+    },
+    {
+     "t": "Payroll Analyst Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/payroll-analyst-cohere",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": [
+      "remoto"
+     ]
+    },
+    {
+     "t": "Product & Technology Communications Manager Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/product-technology-communications-manager-cohere",
+     "l": "Remoto",
+     "f": "2026-12-02",
      "c": [
       "remoto"
      ]
@@ -7509,20 +7396,40 @@
    ],
    "lista": [
     {
-     "t": "Senior Solutions Architect Operations Manager Remoto · hace 3 horas en RemotoJob",
-     "u": "https://remotojob.com/oferta/senior-solutions-architect-operations-manager-gitlab",
+     "t": "Senior Compensation Analyst Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/senior-compensation-analyst-tailscale",
      "l": "Remoto"
     },
     {
-     "t": "Customer Success Manager Remoto · hace 4 horas en RemotoJob",
-     "u": "https://remotojob.com/oferta/customer-success-manager-airtable",
+     "t": "Software Engineer, Infrastructure Engineering Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/software-engineer-infrastructure-engineering-reddit",
+     "l": "Remoto"
+    },
+    {
+     "t": "Software Engineer, Content Platform Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/software-engineer-content-platform-reddit",
+     "l": "Remoto"
+    },
+    {
+     "t": "Staff Android Engineer, Android Platform Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/staff-android-engineer-android-platform-reddit",
+     "l": "Remoto"
+    },
+    {
+     "t": "Payroll Analyst Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/payroll-analyst-cohere",
+     "l": "Remoto"
+    },
+    {
+     "t": "Product & Technology Communications Manager Remoto · hace 6 horas en RemotoJob",
+     "u": "https://remotojob.com/oferta/product-technology-communications-manager-cohere",
      "l": "Remoto"
     }
    ]
   },
   "tiempo-de-juego": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": false,
@@ -7542,7 +7449,7 @@
   },
   "transforma": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7551,7 +7458,7 @@
   },
   "transparency-international": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.transparency.org/whoweare/work",
    "activas": 0,
    "pagina_cambio": false,
@@ -7560,7 +7467,7 @@
   },
   "u-s-embassy-in-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7568,12 +7475,30 @@
    "lista": []
   },
   "the-nature-conservancy": {
-   "estado": "error",
-   "revision": "2026-11-30 19:07",
-   "nota": "HTTPError: 429 Client Error: Too Many Requests for url: https://nature.wd108.myworkdayjobs.com/en-US/ExternalCareers",
-   "activas": 3,
+   "estado": "ok",
+   "revision": "2026-12-02 04:05",
+   "nota": "",
+   "activas": 5,
    "pagina_cambio": false,
    "nuevas": [
+    {
+     "t": "Director of Freshwater Programs",
+     "u": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remoto---Nueva-Jersey/Director-of-Freshwater-Programs_JR104462",
+     "l": "Remoto - Nueva Jersey",
+     "f": "2026-12-02",
+     "c": [
+      "remoto"
+     ]
+    },
+    {
+     "t": "Contract Specialist, Great Plains",
+     "u": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remoto-EE-UU/Contract-Specialist--Great-Plains_JR104342",
+     "l": "Remoto, EE. UU.",
+     "f": "2026-12-02",
+     "c": [
+      "remoto"
+     ]
+    },
     {
      "t": "Director, Global Marketing Integration",
      "u": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remoto-Washington-DC/Director--Global-Marketing-Integration_JR104454",
@@ -7617,12 +7542,22 @@
      "t": "Development Operations Specialist, California",
      "u": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remoto---California/Development-Operations-Specialist--California_JR104470",
      "l": "Remoto - California"
+    },
+    {
+     "t": "Director of Freshwater Programs",
+     "u": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remoto---Nueva-Jersey/Director-of-Freshwater-Programs_JR104462",
+     "l": "Remoto - Nueva Jersey"
+    },
+    {
+     "t": "Contract Specialist, Great Plains",
+     "u": "https://nature.wd108.myworkdayjobs.com/ExternalCareers/job/Remoto-EE-UU/Contract-Specialist--Great-Plains_JR104342",
+     "l": "Remoto, EE. UU."
     }
    ]
   },
   "un-foundation": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://unfoundation.org/careers/",
    "activas": 0,
    "pagina_cambio": false,
@@ -7631,7 +7566,7 @@
   },
   "swissaid-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": false,
@@ -7651,32 +7586,30 @@
   },
   "un-job-net": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
    "nuevas": [
     {
-     "t": "Asistente Técnico/a de Información, Orientación y Asistencia Legal (ICLA) (Quibdó-Colombia)",
-     "u": "https://www.unjobnet.org/jobs/detail/nrc-asistente-tcnicoa-de-informacin-orientacin-y-asistencia-legal-icla-quibdcolo-91103323",
-     "l": "Colombia",
-     "f": "2026-11-30",
-     "c": [
-      "Colombia"
-     ]
+     "t": "Advisor, Marine Pollution Monitoring",
+     "u": "https://www.unjobnet.org/jobs/detail/unops-advisor-marine-pollution-monitoring-91142489",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": []
     }
    ],
    "lista": [
     {
-     "t": "Asistente Técnico/a de Información, Orientación y Asistencia Legal (ICLA) (Quibdó-Colombia)",
-     "u": "https://www.unjobnet.org/jobs/detail/nrc-asistente-tcnicoa-de-informacin-orientacin-y-asistencia-legal-icla-quibdcolo-91103323",
-     "l": "Colombia"
+     "t": "Advisor, Marine Pollution Monitoring",
+     "u": "https://www.unjobnet.org/jobs/detail/unops-advisor-marine-pollution-monitoring-91142489",
+     "l": "Remoto"
     }
    ]
   },
   "un-partner-portal": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7685,7 +7618,7 @@
   },
   "un-volunteers": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -7694,7 +7627,7 @@
   },
   "transparencia-por-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7703,7 +7636,7 @@
   },
   "un-women": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.unwomen.org/en/jobs/unwomen",
    "activas": 0,
    "pagina_cambio": false,
@@ -7712,7 +7645,7 @@
   },
   "trickle-up": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7721,7 +7654,7 @@
   },
   "un-refugee-agency": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 429 Client Error: Too Many Requests for url: https://unhcr.wd3.myworkdayjobs.com/External",
    "activas": 0,
    "pagina_cambio": false,
@@ -7730,7 +7663,7 @@
   },
   "unesco": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7739,7 +7672,7 @@
   },
   "unfpa": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 7,
    "pagina_cambio": true,
@@ -7766,8 +7699,8 @@
      "l": "Colombia"
     },
     {
-     "t": "Profesional técnico/a para apoyo técnico y operativo del convenio de cuidado",
-     "u": "https://colombia.unfpa.org/es/vacancies/profesional-t%C3%A9cnicoa-para-apoyo-t%C3%A9cnico-y-operativo-del-convenio-de-cuidado",
+     "t": "Asociado/a para la coordinación de la implementación territorial de las estrategias del Programa Nacional de Cuidado",
+     "u": "https://colombia.unfpa.org/es/vacancies/asociadoa-para-la-coordinaci%C3%B3n-de-la-implementaci%C3%B3n-territorial-de-las-estrategias-del",
      "l": "Colombia"
     },
     {
@@ -7784,7 +7717,7 @@
   },
   "unesco-international-institute-for-educational-planning": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7793,7 +7726,7 @@
   },
   "united-nations-department-of-safety-and-security-undss-in-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7802,7 +7735,7 @@
   },
   "union-europea-en-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7811,16 +7744,32 @@
   },
   "unicef-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 0,
+   "activas": 1,
    "pagina_cambio": false,
-   "nuevas": [],
-   "lista": []
+   "nuevas": [
+    {
+     "t": "Nutrition Coordination Consultant (Global Support Hub), Rome, Italy (remote) 7.5 months – Req: 597318",
+     "u": "https://jobs.unicef.org/jobs/nutrition-coordination-consultant-global-support-hub-rome-italy-remote-7-5-months-req-597318-italy",
+     "l": "Remoto",
+     "f": "2026-12-02",
+     "c": [
+      "remote"
+     ]
+    }
+   ],
+   "lista": [
+    {
+     "t": "Nutrition Coordination Consultant (Global Support Hub), Rome, Italy (remote) 7.5 months – Req: 597318",
+     "u": "https://jobs.unicef.org/jobs/nutrition-coordination-consultant-global-support-hub-rome-italy-remote-7-5-months-req-597318-italy",
+     "l": "Remoto"
+    }
+   ]
   },
   "united-nations-verification-mission": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7829,7 +7778,7 @@
   },
   "unesco-mahatma-gandhi-institute-of-education-for-peace-and-sustainable-development-mgiep": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7838,7 +7787,7 @@
   },
   "united-states-institute-of-peace": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -7847,7 +7796,7 @@
   },
   "united-way-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": false,
@@ -7867,7 +7816,7 @@
   },
   "universidad-ean": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": false,
@@ -7887,7 +7836,7 @@
   },
   "universidad-icesi": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -7896,7 +7845,7 @@
   },
   "unjobs": {
    "estado": "bloqueada",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "robots.txt no permite rastrear esta página",
    "activas": 0,
    "pagina_cambio": false,
@@ -7905,7 +7854,7 @@
   },
   "universidad-santo-tomas": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 156,
    "pagina_cambio": false,
@@ -8115,7 +8064,7 @@
   },
   "unv": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -8124,25 +8073,25 @@
   },
   "unu-wider": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "united-nations-international-computing-centre-unicc": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": true,
+   "pagina_cambio": false,
    "nuevas": [],
    "lista": []
   },
   "value-for-women": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8151,7 +8100,7 @@
   },
   "van-leer-foundation": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8160,38 +8109,22 @@
   },
   "war-child": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
-   "activas": 2,
+   "activas": 1,
    "pagina_cambio": false,
-   "nuevas": [
-    {
-     "t": "OFICIAL OPERATIVO Y COMUNITARIO DEBE VIVIR EN BARRANQUILLA",
-     "u": "https://war-child-alliance.jobs.personio.com/job/2603320",
-     "l": "Colombia - Bogota office",
-     "f": "2026-11-26",
-     "c": [
-      "Colombia",
-      "Bogotá"
-     ]
-    }
-   ],
+   "nuevas": [],
    "lista": [
     {
      "t": "Internals Only: Senior Safeguarding Specialist (Fundraising Members, Country Cluster)",
      "u": "https://war-child-alliance.jobs.personio.com/job/2658748",
      "l": "Hybrid / Remote"
-    },
-    {
-     "t": "OFICIAL OPERATIVO Y COMUNITARIO DEBE VIVIR EN BARRANQUILLA",
-     "u": "https://war-child-alliance.jobs.personio.com/job/2603320",
-     "l": "Colombia - Bogota office"
     }
    ]
   },
   "wildlife-conservation-network": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 2,
    "pagina_cambio": false,
@@ -8211,7 +8144,7 @@
   },
   "we-effect": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8220,7 +8153,7 @@
   },
   "wildlife-conservation-society": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8229,7 +8162,7 @@
   },
   "wildlife-works": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8238,7 +8171,7 @@
   },
   "wings": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -8247,7 +8180,7 @@
   },
   "witness-for-peace-solidarity-collective": {
    "estado": "omitida",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "Sin página de vacantes en el radar",
    "activas": 0,
    "pagina_cambio": false,
@@ -8256,7 +8189,7 @@
   },
   "wildlife-conservation-society-colombia": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 3,
    "pagina_cambio": false,
@@ -8281,7 +8214,7 @@
   },
   "women-s-link-worldwide": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8290,7 +8223,7 @@
   },
   "wola-oficina-en-washington-para-asuntos-latinoamericanos": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8299,7 +8232,7 @@
   },
   "work-for-good": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -8308,7 +8241,7 @@
   },
   "world-bank": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8317,7 +8250,7 @@
   },
   "work-on-climate": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8326,16 +8259,16 @@
   },
   "world-bicycle-relief": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
-   "pagina_cambio": false,
+   "pagina_cambio": true,
    "nuevas": [],
    "lista": []
   },
   "world-resources-institute-wri": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": false,
@@ -8344,7 +8277,7 @@
   },
   "world-food-programme": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "La página no es HTML (application/json)",
    "activas": 0,
    "pagina_cambio": false,
@@ -8353,7 +8286,7 @@
   },
   "wwf-colombia": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 403 Client Error: Forbidden for url: https://www.wwf.org.co/about_us/empleos_y_becas/",
    "activas": 6,
    "pagina_cambio": false,
@@ -8393,7 +8326,7 @@
   },
   "zoa": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 0,
    "pagina_cambio": true,
@@ -8402,7 +8335,7 @@
   },
   "vacancy-bridge": {
    "estado": "ok",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "",
    "activas": 1,
    "pagina_cambio": true,
@@ -8417,7 +8350,7 @@
   },
   "velezreyes": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 502 Server Error: Bad Gateway for url: https://velezreyesmas.com/trabaja-con-nosotros/",
    "activas": 0,
    "pagina_cambio": false,
@@ -8426,7 +8359,7 @@
   },
   "world-vision": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "HTTPError: 429 Client Error: Too Many Requests for url: https://worldvision.wd1.myworkdayjobs.com/es/WorldVisionInternational",
    "activas": 1,
    "pagina_cambio": false,
@@ -8441,7 +8374,7 @@
   },
   "un-career-net": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "ConnectionError: HTTPSConnectionPool(host='uncareer.net', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='uncareer.net', port=4",
    "activas": 0,
    "pagina_cambio": false,
@@ -8450,7 +8383,7 @@
   },
   "mckinsey": {
    "estado": "error",
-   "revision": "2026-11-30 19:07",
+   "revision": "2026-12-02 04:05",
    "nota": "ReadTimeout: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=25)",
    "activas": 0,
    "pagina_cambio": false,
